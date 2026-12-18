@@ -17,7 +17,7 @@ Each folder has `README.md` (results first), `notes.md` (three-pass reading note
 
 ## Website page
 
-`website/replications.html` is a self-contained research page (findings vs the published papers, one card per paper, figures in `website/img/`) ready to drop into a personal site. Replace `[YOUR NAME]` in the header and footer.
+Live at **https://neelabho.github.io/paper-replications/** (GitHub Pages). The page is `website/replications.html`, self-contained, with figures in `website/img/`: findings vs the published papers and one card per paper.
 
 ## Environments (one per conflicting dependency set)
 
