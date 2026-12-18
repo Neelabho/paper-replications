@@ -13,3 +13,12 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 qwen3:8b: 281 pairs, 682 calls, 552 to do
   1/552  6.1s/call  eta 56 min
   21/552  3.8s/call  eta 33 min
+  41/552  3.7s/call  eta 32 min
+  61/552  4.0s/call  eta 33 min
+  81/552  4.4s/call  eta 34 min
+  101/552  4.6s/call  eta 35 min
+  121/552  4.7s/call  eta 34 min
+  141/552  4.6s/call  eta 31 min
+  161/552  4.5s/call  eta 29 min
+  181/552  4.4s/call  eta 27 min
+  201/552  4.3s/call  eta 25 min

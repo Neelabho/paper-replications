@@ -1,0 +1,3042 @@
+[
+ {
+  "id": 0,
+  "unconstrained": {
+   "text": "{\"vendor\": \"VERTEX HARDWARE LTD\", \"date\": \"2023-09-23\", \"total\": 11839.71, \"currency\": \"INR\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 43.54993181980469,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"VERTEX HARDWARE LTD\", \"date\": \"2023-09-23\", \"total\": 11839.71, \"currency\": \"INR\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 2.0127007737755775,
+   "ms_per_tok": 42.59428977225484,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive": {
+   "text": "{\"vendor\": \"VERTEX HARDWARE LTD\", \"date\": \"2023-09-23\", \"total\": 11839.71, \"currency\": \"INR\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 72.90245736525817,
+   "ms_per_tok": 79.84204354844141,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive_equals_indexed": true
+ },
+ {
+  "id": 1,
+  "unconstrained": {
+   "text": "{\"vendor\": \"COPPERLEAF FREIGHT INC\", \"date\": \"2024-04-28\", \"total\": 23568.49, \"currency\": \"USD\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 40.684145379890786,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"COPPERLEAF FREIGHT INC\", \"date\": \"2024-04-28\", \"total\": 23568.49, \"currency\": \"USD\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.032768654141654356,
+   "ms_per_tok": 42.23813476694867,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive": {
+   "text": "{\"vendor\": \"COPPERLEAF FREIGHT INC\", \"date\": \"2024-04-28\", \"total\": 23568.49, \"currency\": \"USD\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 84.36293703840768,
+   "ms_per_tok": 92.85547427753819,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive_equals_indexed": true
+ },
+ {
+  "id": 2,
+  "unconstrained": {
+   "text": "{\"vendor\": \"PINECREST ENERGY INC\", \"date\": \"2023-06-03\", \"total\": 18852.79, \"currency\": \"EUR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 42.16745555297368,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"PINECREST ENERGY INC\", \"date\": \"2023-06-03\", \"total\": 18852.79, \"currency\": \"EUR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.04254534012741513,
+   "ms_per_tok": 43.435629622803795,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive": {
+   "text": "{\"vendor\": \"PINECREST ENERGY INC\", \"date\": \"2023-06-03\", \"total\": 18852.79, \"currency\": \"EUR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 73.4095601985852,
+   "ms_per_tok": 79.80913148882489,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive_equals_indexed": true
+ },
+ {
+  "id": 3,
+  "unconstrained": {
+   "text": "{\"vendor\": \"HARBOR TEXTILES INC\", \"date\": \"2024-07-07\", \"total\": 45585.96, \"currency\": \"EUR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 40.387417598524024,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"HARBOR TEXTILES INC\", \"date\": \"2024-07-07\", \"total\": 45585.96, \"currency\": \"EUR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.035579631932907634,
+   "ms_per_tok": 50.62083146638341,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive": {
+   "text": "{\"vendor\": \"HARBOR TEXTILES INC\", \"date\": \"2024-07-07\", \"total\": 45585.96, \"currency\": \"EUR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 72.8386351114346,
+   "ms_per_tok": 79.93290833094053,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive_equals_indexed": true
+ },
+ {
+  "id": 4,
+  "unconstrained": {
+   "text": "{\"vendor\": \"JUNIPER SUPPLIES LTD\", \"date\": \"2024-07-07\", \"total\": 14210.22, \"currency\": \"USD\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 48.725045211811334,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": false
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"JUNIPER SUPPLIES LTD\", \"date\": \"2024-07-07\", \"total\": 14210.22, \"currency\": \"USD\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.03211791230801572,
+   "ms_per_tok": 38.94550266101005,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": false
+   }
+  },
+  "naive": {
+   "text": "{\"vendor\": \"JUNIPER SUPPLIES LTD\", \"date\": \"2024-07-07\", \"total\": 14210.22, \"currency\": \"USD\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 80.63536884877435,
+   "ms_per_tok": 89.55141755336143,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": false
+   }
+  },
+  "naive_equals_indexed": true
+ },
+ {
+  "id": 5,
+  "unconstrained": {
+   "text": "{\"vendor\": \"ORION PRINT WORKS LTD\", \"date\": \"2023-10-05\", \"total\": 10255.79, \"currency\": \"USD\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 42.71026110897461,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"ORION PRINT WORKS LTD\", \"date\": \"2023-10-05\", \"total\": 10255.79, \"currency\": \"USD\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.040179718699720174,
+   "ms_per_tok": 42.48939351592627,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive": {
+   "text": "{\"vendor\": \"ORION PRINT WORKS LTD\", \"date\": \"2023-10-05\", \"total\": 10255.79, \"currency\": \"USD\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 72.09439155024786,
+   "ms_per_tok": 78.67630739799804,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive_equals_indexed": true
+ },
+ {
+  "id": 6,
+  "unconstrained": {
+   "text": "{\"vendor\": \"ORION DESIGN CO PVT LTD\", \"date\": \"2023-05-03\", \"total\": 9570.72, \"currency\": \"INR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 44.80222010802802,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"ORION DESIGN CO PVT LTD\", \"date\": \"2023-05-03\", \"total\": 9570.72, \"currency\": \"INR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0359809086860522,
+   "ms_per_tok": 40.200277170895234,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive": {
+   "text": "{\"vendor\": \"ORION DESIGN CO PVT LTD\", \"date\": \"2023-05-03\", \"total\": 9570.72, \"currency\": \"INR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 82.33748643112409,
+   "ms_per_tok": 89.79032336956944,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive_equals_indexed": true
+ },
+ {
+  "id": 7,
+  "unconstrained": {
+   "text": "{\"vendor\": \"HARBOR FOODS LTD\", \"date\": \"2023-08-15\", \"total\": 3658.26, \"currency\": \"USD\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 49.360169521109626,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"HARBOR FOODS LTD\", \"date\": \"2023-08-15\", \"total\": 3658.26, \"currency\": \"USD\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.03760701722719453,
+   "ms_per_tok": 45.740037886637516,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive": {
+   "text": "{\"vendor\": \"HARBOR FOODS LTD\", \"date\": \"2023-08-15\", \"total\": 3658.26, \"currency\": \"USD\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 84.03555967908522,
+   "ms_per_tok": 91.36348295512356,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive_equals_indexed": true
+ },
+ {
+  "id": 8,
+  "unconstrained": {
+   "text": "{\"vendor\": \"MAPLE ANALYTICS INC\", \"date\": \"2024-06-26\", \"total\": 22165.81, \"currency\": \"GBP\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 39.41671111000081,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"MAPLE ANALYTICS INC\", \"date\": \"2024-06-26\", \"total\": 22165.81, \"currency\": \"GBP\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.029595366989572842,
+   "ms_per_tok": 43.382278710810674,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive": {
+   "text": "{\"vendor\": \"MAPLE ANALYTICS INC\", \"date\": \"2024-06-26\", \"total\": 22165.81, \"currency\": \"GBP\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 78.54943614349597,
+   "ms_per_tok": 86.22151572878163,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive_equals_indexed": true
+ },
+ {
+  "id": 9,
+  "unconstrained": {
+   "text": "{\"vendor\": \"REDWOOD ANALYTICS LLC\", \"date\": \"2024-05-08\", \"total\": 5431.49, \"currency\": \"GBP\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 40.192050182006575,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"REDWOOD ANALYTICS LLC\", \"date\": \"2024-05-08\", \"total\": 5431.49, \"currency\": \"GBP\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.018222532658414406,
+   "ms_per_tok": 39.43807481978597,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive": {
+   "text": "{\"vendor\": \"REDWOOD ANALYTICS LLC\", \"date\": \"2024-05-08\", \"total\": 5431.49, \"currency\": \"GBP\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 72.64441950775853,
+   "ms_per_tok": 79.27567897554995,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "naive_equals_indexed": true
+ },
+ {
+  "id": 10,
+  "unconstrained": {
+   "text": "{\"vendor\": \"WILLOW SUPPLIES GMBH\", \"date\": \"2024-08-04\", \"total\": 979.34, \"currency\": \"INR\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 48.243882109787556,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"WILLOW SUPPLIES GMBH\", \"date\": \"2024-08-04\", \"total\": 979.34, \"currency\": \"INR\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.03343262769123341,
+   "ms_per_tok": 54.45001329334968,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 11,
+  "unconstrained": {
+   "text": "{\"vendor\": \"BLUEBIRD LABS INC\", \"date\": \"2023-11-16\", \"total\": 25310.42, \"currency\": \"INR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 46.94280162980051,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"BLUEBIRD LABS INC\", \"date\": \"2023-11-16\", \"total\": 25310.42, \"currency\": \"INR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.07076363038757573,
+   "ms_per_tok": 66.88258332787487,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 12,
+  "unconstrained": {
+   "text": "{\"vendor\": \"ORION FOODS INC\", \"date\": \"2023-07-06\", \"total\": 20917.22, \"currency\": \"USD\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 43.52814961351793,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"ORION FOODS INC\", \"date\": \"2023-07-06\", \"total\": 20917.22, \"currency\": \"USD\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.09852173124355348,
+   "ms_per_tok": 41.33316570236771,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 13,
+  "unconstrained": {
+   "text": "{\"vendor\": \"REDWOOD TEXTILES INC\", \"date\": \"2024-01-11\", \"total\": 16844.95, \"currency\": \"USD\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 47.156707383692265,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"REDWOOD TEXTILES INC\", \"date\": \"2024-01-11\", \"total\": 16844.95, \"currency\": \"USD\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.019737699238414116,
+   "ms_per_tok": 39.46378313809294,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 14,
+  "unconstrained": {
+   "text": "{\"vendor\": \"BLUEBIRD FOODS LLC\", \"date\": \"03-06-2023\", \"total\": 17989.82, \"currency\": \"GBP\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 43.40978981927037,
+   "valid": false,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"BLUEBIRD FOODS LLC\", \"date\": \"0362-03-20\", \"total\": 17989.82, \"currency\": \"GBP\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.032048227472437754,
+   "ms_per_tok": 41.476982402511766,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 15,
+  "unconstrained": {
+   "text": "{\"vendor\": \"GRANITE LABS INC\", \"date\": \"2023-12-18\", \"total\": 598.29, \"currency\": \"USD\"}",
+   "n_tokens": 43,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 49.3640067694752,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"GRANITE LABS INC\", \"date\": \"2023-12-18\", \"total\": 598.29, \"currency\": \"USD\"}",
+   "n_tokens": 43,
+   "mask_ms_per_tok": 0.0474990161439014,
+   "ms_per_tok": 43.99700195333639,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 16,
+  "unconstrained": {
+   "text": "{\"vendor\": \"VERTEX FREIGHT LTD\", \"date\": \"2023-03-09\", \"total\": 10156.93, \"currency\": \"USD\"}",
+   "n_tokens": 43,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 43.69057462615676,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"VERTEX FREIGHT LTD\", \"date\": \"2023-03-09\", \"total\": 10156.93, \"currency\": \"USD\"}",
+   "n_tokens": 43,
+   "mask_ms_per_tok": 0.04436344254848569,
+   "ms_per_tok": 42.62046025372868,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 17,
+  "unconstrained": {
+   "text": "{\"vendor\": \"ORION HARDWARE LTD\", \"date\": \"2024-01-13\", \"total\": 3651.33, \"currency\": \"EUR\"}",
+   "n_tokens": 43,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 42.915759700198855,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"ORION HARDWARE LTD\", \"date\": \"2024-01-13\", \"total\": 3651.33, \"currency\": \"EUR\"}",
+   "n_tokens": 43,
+   "mask_ms_per_tok": 0.04593222293742867,
+   "ms_per_tok": 43.039107554440584,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 18,
+  "unconstrained": {
+   "text": "{\"vendor\": \"REDWOOD PRINT WORKS\", \"date\": \"2023-02-13\", \"total\": 6180.12, \"currency\": \"EUR\"}",
+   "n_tokens": 43,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 42.580766484227986,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"REDWOOD PRINT WORKS\", \"date\": \"2023-02-13\", \"total\": 6180.12, \"currency\": \"EUR\"}",
+   "n_tokens": 43,
+   "mask_ms_per_tok": 0.03790317731367987,
+   "ms_per_tok": 42.31561242256227,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 19,
+  "unconstrained": {
+   "text": "{\"vendor\": \"JUNIPER DESIGN CO GMBH\", \"date\": \"2024-11-14\", \"total\": 26250.92, \"currency\": \"INR\"}",
+   "n_tokens": 49,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 61.75108759055789,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"JUNIPER DESIGN CO GMBH\", \"date\": \"2024-11-14\", \"total\": 26250.92, \"currency\": \"INR\"}",
+   "n_tokens": 49,
+   "mask_ms_per_tok": 0.03925501844104456,
+   "ms_per_tok": 47.81219473450768,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 20,
+  "unconstrained": {
+   "text": "{\"vendor\": \"SILVERLINE ENERGY\", \"date\": \"2024-04-26\", \"total\": 1071.75, \"currency\": \"USD\"}",
+   "n_tokens": 43,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 40.92886627565117,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"SILVERLINE ENERGY\", \"date\": \"2024-04-26\", \"total\": 1071.75, \"currency\": \"USD\"}",
+   "n_tokens": 43,
+   "mask_ms_per_tok": 0.0334419310092926,
+   "ms_per_tok": 66.1976715105824,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 21,
+  "unconstrained": {
+   "text": "{\"vendor\": \"ZEPHYR CONSULTING PVT LTD\", \"date\": \"2024-01-27\", \"total\": 2219.7, \"currency\": \"USD\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 40.265615236886006,
+   "valid": false,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"ZEPHYR CONSULTING PVT LTD\", \"date\": \"2024-01-27\", \"total\": 2219.70, \"currency\": \"USD\"}",
+   "n_tokens": 48,
+   "mask_ms_per_tok": 0.042166735511273146,
+   "ms_per_tok": 41.325289062418356,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 22,
+  "unconstrained": {
+   "text": "{\"vendor\": \"PINECREST SUPPLIES\", \"date\": \"2023-01-01\", \"total\": 9547.79, \"currency\": \"EUR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 43.21814628524913,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"PINECREST SUPPLIES\", \"date\": \"2023-01-01\", \"total\": 9547.79, \"currency\": \"EUR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.05077974249919256,
+   "ms_per_tok": 36.463983331082595,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 23,
+  "unconstrained": {
+   "text": "{\"vendor\": \"GRANITE HARDWARE LLC\", \"date\": \"2024-05-18\", \"total\": 2312.29, \"currency\": \"USD\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 40.98016854947094,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"GRANITE HARDWARE LLC\", \"date\": \"2024-05-18\", \"total\": 2312.29, \"currency\": \"USD\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.042034974533387205,
+   "ms_per_tok": 40.96519886727699,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 24,
+  "unconstrained": {
+   "text": "{\"vendor\": \"TIDEWATER PRINT WORKS GMBH\", \"date\": \"2024-05-17\", \"total\": 30699.42, \"currency\": \"USD\"}",
+   "n_tokens": 49,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 43.27413775692029,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"TIDEWATER PRINT WORKS GMBH\", \"date\": \"2024-05-17\", \"total\": 30699.42, \"currency\": \"USD\"}",
+   "n_tokens": 49,
+   "mask_ms_per_tok": 0.0362015110725651,
+   "ms_per_tok": 40.60685969604065,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 25,
+  "unconstrained": {
+   "text": "{\"vendor\": \"ZEPHYR CONSULTING\", \"date\": \"2023-03-19\", \"total\": 10294.1, \"currency\": \"USD\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 40.7844638865855,
+   "valid": false,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"ZEPHYR CONSULTING\", \"date\": \"2023-03-19\", \"total\": 10294.10, \"currency\": \"USD\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.026702982090089634,
+   "ms_per_tok": 39.380415762855634,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 26,
+  "unconstrained": {
+   "text": "{\"vendor\": \"HARBOR HARDWARE LLC\", \"date\": \"01-02-2023\", \"total\": 19024.09, \"currency\": \"INR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 42.728623193081305,
+   "valid": false,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"HARBOR HARDWARE LLC\", \"date\": \"0120-02-20\", \"total\": 19024.09, \"currency\": \"INR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0658333554620976,
+   "ms_per_tok": 67.75005978187951,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 27,
+  "unconstrained": {
+   "text": "{\"vendor\": \"JUNIPER PRINT WORKS LTD\", \"date\": \"2023-07-29\", \"total\": 7385.54, \"currency\": \"USD\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 42.35750906493353,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"JUNIPER PRINT WORKS LTD\", \"date\": \"2023-07-29\", \"total\": 7385.54, \"currency\": \"USD\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.04609057720264663,
+   "ms_per_tok": 41.28586413318534,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 28,
+  "unconstrained": {
+   "text": "{\"vendor\": \"GRANITE FOODS INC\", \"date\": \"2024-07-20\", \"total\": 9919.85, \"currency\": \"GBP\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 57.48288920255039,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"GRANITE FOODS INC\", \"date\": \"2024-07-20\", \"total\": 9919.85, \"currency\": \"GBP\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.031399567061188544,
+   "ms_per_tok": 39.11278600042517,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 29,
+  "unconstrained": {
+   "text": "{\"vendor\": \"PINECREST PRINT WORKS LLC\", \"date\": \"2023-10-26\", \"total\": 467.80, \"currency\": \"GBP\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 48.24921850942903,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"PINECREST PRINT WORKS LLC\", \"date\": \"2023-10-26\", \"total\": 467.80, \"currency\": \"GBP\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0327629709823264,
+   "ms_per_tok": 40.2992009340475,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 30,
+  "unconstrained": {
+   "text": "{\"vendor\": \"WILLOW ENERGY LLC\", \"date\": \"2024-08-28\", \"total\": 5025.42, \"currency\": \"INR\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 36.33711647919633,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"WILLOW ENERGY LLC\", \"date\": \"2024-08-28\", \"total\": 5025.42, \"currency\": \"INR\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.019048271827738394,
+   "ms_per_tok": 34.96738163944842,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 31,
+  "unconstrained": {
+   "text": "{\"vendor\": \"COPPERLEAF ANALYTICS LTD\", \"date\": \"2023-10-11\", \"total\": 19821.13, \"currency\": \"USD\"}",
+   "n_tokens": 48,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 39.079346349656895,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"COPPERLEAF ANALYTICS LTD\", \"date\": \"2023-10-11\", \"total\": 19821.13, \"currency\": \"USD\"}",
+   "n_tokens": 48,
+   "mask_ms_per_tok": 0.03425342341264089,
+   "ms_per_tok": 38.24682204382649,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 32,
+  "unconstrained": {
+   "text": "{\"vendor\": \"ZEPHYR DESIGN CO GMBH\", \"date\": \"2023-01-08\", \"total\": 11686.25, \"currency\": \"EUR\"}",
+   "n_tokens": 48,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 45.33457204039829,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"ZEPHYR DESIGN CO GMBH\", \"date\": \"2023-01-08\", \"total\": 11686.25, \"currency\": \"EUR\"}",
+   "n_tokens": 48,
+   "mask_ms_per_tok": 0.041700482446079455,
+   "ms_per_tok": 42.811267373811766,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 33,
+  "unconstrained": {
+   "text": "{\"vendor\": \"PINECREST TEXTILES GMBH\", \"date\": \"2023-10-14\", \"total\": 16604.79, \"currency\": \"USD\"}",
+   "n_tokens": 48,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 43.99295224963377,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"PINECREST TEXTILES GMBH\", \"date\": \"2023-10-14\", \"total\": 16604.79, \"currency\": \"USD\"}",
+   "n_tokens": 48,
+   "mask_ms_per_tok": 0.025231740437448025,
+   "ms_per_tok": 38.27100695828752,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 34,
+  "unconstrained": {
+   "text": "{\"vendor\": \"COPPERLEAF FOODS INC\", \"date\": \"2024-06-30\", \"total\": 6997.57, \"currency\": \"GBP\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 43.99508695907729,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"COPPERLEAF FOODS INC\", \"date\": \"2024-06-30\", \"total\": 6997.57, \"currency\": \"GBP\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.042180343450087567,
+   "ms_per_tok": 39.813277174961634,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 35,
+  "unconstrained": {
+   "text": "{\"vendor\": \"VERTEX ENERGY INC\", \"date\": \"2023-10-27\", \"total\": 9930.23, \"currency\": \"INR\"}",
+   "n_tokens": 42,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 43.1352162600628,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"VERTEX ENERGY INC\", \"date\": \"2023-10-27\", \"total\": 9930.23, \"currency\": \"INR\"}",
+   "n_tokens": 42,
+   "mask_ms_per_tok": 0.03830060207595428,
+   "ms_per_tok": 39.79565873963847,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 36,
+  "unconstrained": {
+   "text": "{\"vendor\": \"WILLOW PRINT WORKS GMBH\", \"date\": \"2024-05-15\", \"total\": 1567.28, \"currency\": \"GBP\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 40.95469767901491,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"WILLOW PRINT WORKS GMBH\", \"date\": \"2024-05-15\", \"total\": 1567.28, \"currency\": \"GBP\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.03472877606908058,
+   "ms_per_tok": 38.94503280877116,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 37,
+  "unconstrained": {
+   "text": "{\"vendor\": \"VERTEX SUPPLIES PVT LTD\", \"date\": \"2023-03-10\", \"total\": 217.92, \"currency\": \"USD\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 39.27533426957036,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"VERTEX SUPPLIES PVT LTD\", \"date\": \"2023-03-10\", \"total\": 217.92, \"currency\": \"USD\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.03493851876224984,
+   "ms_per_tok": 40.93188445337794,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 38,
+  "unconstrained": {
+   "text": "{\"vendor\": \"SILVERLINE PRINT WORKS LTD\", \"date\": \"2024-03-20\", \"total\": 9162.75, \"currency\": \"USD\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 43.06781702452218,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": false
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"SILVERLINE PRINT WORKS LTD\", \"date\": \"2024-03-20\", \"total\": 9162.75, \"currency\": \"USD\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.04445840908295434,
+   "ms_per_tok": 40.406361409543976,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": false
+   }
+  }
+ },
+ {
+  "id": 39,
+  "unconstrained": {
+   "text": "{\"vendor\": \"WILLOW LABS GMBH\", \"date\": \"2023-08-14\", \"total\": 2556.46, \"currency\": \"EUR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 41.9194673937138,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"WILLOW LABS GMBH\", \"date\": \"2023-08-14\", \"total\": 2556.46, \"currency\": \"EUR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.04838043115223232,
+   "ms_per_tok": 42.604998194450594,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 40,
+  "unconstrained": {
+   "text": "{\"vendor\": \"SILVERLINE CONSULTING GMBH\", \"date\": \"2024-04-14\", \"total\": 15329.58, \"currency\": \"USD\"}",
+   "n_tokens": 49,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 40.164664957900435,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"SILVERLINE CONSULTING GMBH\", \"date\": \"2024-04-14\", \"total\": 15329.58, \"currency\": \"USD\"}",
+   "n_tokens": 49,
+   "mask_ms_per_tok": 0.044460869299209844,
+   "ms_per_tok": 40.395243202659245,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 41,
+  "unconstrained": {
+   "text": "{\"vendor\": \"VERTEX TEXTILES LLC\", \"date\": \"2024-04-09\", \"total\": 3816.38, \"currency\": \"EUR\"}",
+   "n_tokens": 42,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 40.749781737325804,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"VERTEX TEXTILES LLC\", \"date\": \"2024-04-09\", \"total\": 3816.38, \"currency\": \"EUR\"}",
+   "n_tokens": 42,
+   "mask_ms_per_tok": 0.031765894077363466,
+   "ms_per_tok": 43.30950197652869,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 42,
+  "unconstrained": {
+   "text": "{\"vendor\": \"BLUEBIRD PRINT WORKS INC\", \"date\": \"2023-03-24\", \"total\": 11964.8, \"currency\": \"EUR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 38.61841667029593,
+   "valid": false,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"BLUEBIRD PRINT WORKS INC\", \"date\": \"2023-03-24\", \"total\": 11964.80, \"currency\": \"EUR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.032442945825017014,
+   "ms_per_tok": 39.0393333458949,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 43,
+  "unconstrained": {
+   "text": "{\"vendor\": \"BLUEBIRD FOODS PVT LTD\", \"date\": \"2023-03-16\", \"total\": 10959.61, \"currency\": \"USD\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 44.93196187243658,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"BLUEBIRD FOODS PVT LTD\", \"date\": \"2023-03-16\", \"total\": 10959.61, \"currency\": \"USD\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.03194239763344856,
+   "ms_per_tok": 38.737109039929955,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 44,
+  "unconstrained": {
+   "text": "{\"vendor\": \"BLUEBIRD ANALYTICS LLC\", \"date\": \"2024-05-16\", \"total\": 34125.93, \"currency\": \"EUR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 39.183155780293696,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"BLUEBIRD ANALYTICS LLC\", \"date\": \"2024-05-16\", \"total\": 34125.93, \"currency\": \"EUR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.03401275076296018,
+   "ms_per_tok": 42.03863134708904,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 45,
+  "unconstrained": {
+   "text": "{\"vendor\": \"REDWOOD PRINT WORKS LTD\", \"date\": \"2023-05-02\", \"total\": 18123.5, \"currency\": \"USD\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 39.333067225842655,
+   "valid": false,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"REDWOOD PRINT WORKS LTD\", \"date\": \"2023-05-02\", \"total\": 18123.50, \"currency\": \"USD\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.026627738649646442,
+   "ms_per_tok": 39.410902782239845,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 46,
+  "unconstrained": {
+   "text": "{\"vendor\": \"SILVERLINE PRINT WORKS\", \"date\": \"2023-09-03\", \"total\": 19847.05, \"currency\": \"USD\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 33.509310674043775,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"SILVERLINE PRINT WORKS\", \"date\": \"2023-09-03\", \"total\": 19847.05, \"currency\": \"USD\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0431404054245871,
+   "ms_per_tok": 41.405532610319234,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 47,
+  "unconstrained": {
+   "text": "{\"vendor\": \"MAPLE TEXTILES LTD\", \"date\": \"2023-05-19\", \"total\": 10786.36, \"currency\": \"EUR\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 40.05206725030968,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"MAPLE TEXTILES LTD\", \"date\": \"2023-05-19\", \"total\": 10786.36, \"currency\": \"EUR\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.03456625960428606,
+   "ms_per_tok": 40.01542993038046,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 48,
+  "unconstrained": {
+   "text": "{\"vendor\": \"TIDEWATER LABS GMBH\", \"date\": \"2023-11-13\", \"total\": 10680.52, \"currency\": \"USD\"}",
+   "n_tokens": 48,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 52.949854163064934,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"TIDEWATER LABS GMBH\", \"date\": \"2023-11-13\", \"total\": 10680.52, \"currency\": \"USD\"}",
+   "n_tokens": 48,
+   "mask_ms_per_tok": 0.03690459319235136,
+   "ms_per_tok": 40.03103818589201,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 49,
+  "unconstrained": {
+   "text": "{\"vendor\": \"BLUEBIRD PRINT WORKS LTD\", \"date\": \"2023-11-19\", \"total\": 4636.17, \"currency\": \"EUR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 37.881574086431,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"BLUEBIRD PRINT WORKS LTD\", \"date\": \"2023-11-19\", \"total\": 4636.17, \"currency\": \"EUR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.024127779114577506,
+   "ms_per_tok": 41.03413982213371,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 50,
+  "unconstrained": {
+   "text": "{\"vendor\": \"SUMMIT LOGISTICS LTD\", \"date\": \"2023-12-20\", \"total\": 6331.27, \"currency\": \"INR\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 39.235410979017615,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"SUMMIT LOGISTICS LTD\", \"date\": \"2023-12-20\", \"total\": 6331.27, \"currency\": \"INR\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.028482998128641735,
+   "ms_per_tok": 40.00166856514459,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 51,
+  "unconstrained": {
+   "text": "{\"vendor\": \"ZEPHYR SUPPLIES PVT LTD\", \"date\": \"2023-05-06\", \"total\": 2697.94, \"currency\": \"INR\"}",
+   "n_tokens": 49,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 40.93706291834159,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"ZEPHYR SUPPLIES PVT LTD\", \"date\": \"2023-05-06\", \"total\": 2697.94, \"currency\": \"INR\"}",
+   "n_tokens": 49,
+   "mask_ms_per_tok": 0.03861732381795134,
+   "ms_per_tok": 41.1027415123369,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 52,
+  "unconstrained": {
+   "text": "{\"vendor\": \"MAPLE ENERGY LTD\", \"date\": \"2024-04-12\", \"total\": 3350.74, \"currency\": \"USD\"}",
+   "n_tokens": 42,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 39.403327380395716,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"MAPLE ENERGY LTD\", \"date\": \"2024-04-12\", \"total\": 3350.74, \"currency\": \"USD\"}",
+   "n_tokens": 42,
+   "mask_ms_per_tok": 0.029594149617921738,
+   "ms_per_tok": 33.55845435899461,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 53,
+  "unconstrained": {
+   "text": "{\"vendor\": \"JUNIPER LABS LLC\", \"date\": \"2024-06-03\", \"total\": 26096.29, \"currency\": \"GBP\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 38.91918658906513,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"JUNIPER LABS LLC\", \"date\": \"2024-06-03\", \"total\": 26096.29, \"currency\": \"GBP\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.02470828147362108,
+   "ms_per_tok": 40.893452915201046,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 54,
+  "unconstrained": {
+   "text": "{\"vendor\": \"HARBOR HARDWARE INC\", \"date\": \"2024-06-21\", \"total\": 15616.39, \"currency\": \"USD\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 53.668588891418445,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"HARBOR HARDWARE INC\", \"date\": \"2024-06-21\", \"total\": 15616.39, \"currency\": \"USD\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.04004722254143821,
+   "ms_per_tok": 41.25269628647301,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 55,
+  "unconstrained": {
+   "text": "{\"vendor\": \"TIDEWATER ANALYTICS LLC\", \"date\": \"2023-12-05\", \"total\": 9574.92, \"currency\": \"USD\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 46.042352347918175,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"TIDEWATER ANALYTICS LLC\", \"date\": \"2023-12-05\", \"total\": 9574.92, \"currency\": \"USD\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.024870432832318802,
+   "ms_per_tok": 47.00254528459323,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 56,
+  "unconstrained": {
+   "text": "{\"vendor\": \"BLUEBIRD LABS LLC\", \"date\": \"2023-12-16\", \"total\": 12446.31, \"currency\": \"USD\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 40.23299631145265,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"BLUEBIRD LABS LLC\", \"date\": \"2023-12-16\", \"total\": 12446.31, \"currency\": \"USD\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.033283295730749764,
+   "ms_per_tok": 39.00339350932174,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 57,
+  "unconstrained": {
+   "text": "{\"vendor\": \"VERTEX HARDWARE INC\", \"date\": \"2023-11-15\", \"total\": 31939.06, \"currency\": \"GBP\"}",
+   "n_tokens": 43,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 57.423062974500446,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"VERTEX HARDWARE INC\", \"date\": \"2023-11-15\", \"total\": 31939.06, \"currency\": \"GBP\"}",
+   "n_tokens": 43,
+   "mask_ms_per_tok": 0.025605555450500445,
+   "ms_per_tok": 39.47705813943473,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 58,
+  "unconstrained": {
+   "text": "{\"vendor\": \"WILLOW FREIGHT PVT LTD\", \"date\": \"2023-08-22\", \"total\": 7834.94, \"currency\": \"USD\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 40.57936412889672,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"WILLOW FREIGHT PVT LTD\", \"date\": \"2023-08-22\", \"total\": 7834.94, \"currency\": \"USD\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.045888530819312386,
+   "ms_per_tok": 54.73140761276464,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 59,
+  "unconstrained": {
+   "text": "{\"vendor\": \"COPPERLEAF DESIGN CO GMBH\", \"date\": \"2023-08-31\", \"total\": 2395.44, \"currency\": \"INR\"}",
+   "n_tokens": 49,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 41.30778401823981,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"COPPERLEAF DESIGN CO GMBH\", \"date\": \"2023-08-31\", \"total\": 2395.44, \"currency\": \"INR\"}",
+   "n_tokens": 49,
+   "mask_ms_per_tok": 0.048263677947071135,
+   "ms_per_tok": 37.8029727785639,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 60,
+  "unconstrained": {
+   "text": "{\"vendor\": \"REDWOOD HARDWARE INC\", \"date\": \"2024-09-16\", \"total\": 17504.79, \"currency\": \"GBP\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 55.83507575052367,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"REDWOOD HARDWARE INC\", \"date\": \"2024-09-16\", \"total\": 17504.79, \"currency\": \"GBP\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.05311552244661884,
+   "ms_per_tok": 42.492237682877615,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 61,
+  "unconstrained": {
+   "text": "{\"vendor\": \"JUNIPER DESIGN CO\", \"date\": \"2023-10-13\", \"total\": 27163.72, \"currency\": \"GBP\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 44.9304287114905,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"JUNIPER DESIGN CO\", \"date\": \"2023-10-13\", \"total\": 27163.72, \"currency\": \"GBP\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.056464820065432124,
+   "ms_per_tok": 57.83589166692562,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 62,
+  "unconstrained": {
+   "text": "{\"vendor\": \"REDWOOD HARDWARE\", \"date\": \"2023-05-26\", \"total\": 13473.90, \"currency\": \"EUR\"}",
+   "n_tokens": 43,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 40.375229653490834,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"REDWOOD HARDWARE\", \"date\": \"2023-05-26\", \"total\": 13473.90, \"currency\": \"EUR\"}",
+   "n_tokens": 43,
+   "mask_ms_per_tok": 0.03566281046978263,
+   "ms_per_tok": 41.82320734659253,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 63,
+  "unconstrained": {
+   "text": "{\"vendor\": \"COPPERLEAF LOGISTICS PVT LTD\", \"date\": \"2023-06-28\", \"total\": 27322.47, \"currency\": \"GBP\"}",
+   "n_tokens": 49,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 43.509718529613956,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"COPPERLEAF LOGISTICS PVT LTD\", \"date\": \"2023-06-28\", \"total\": 27322.47, \"currency\": \"GBP\"}",
+   "n_tokens": 49,
+   "mask_ms_per_tok": 0.03481881065788318,
+   "ms_per_tok": 45.58105695973702,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 64,
+  "unconstrained": {
+   "text": "{\"vendor\": \"SUMMIT LOGISTICS LLC\", \"date\": \"2024-11-24\", \"total\": 5600.76, \"currency\": \"INR\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 39.1891051126136,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"SUMMIT LOGISTICS LLC\", \"date\": \"2024-11-24\", \"total\": 5600.76, \"currency\": \"INR\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.028993352316319942,
+   "ms_per_tok": 40.46832765875892,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 65,
+  "unconstrained": {
+   "text": "{\"vendor\": \"COPPERLEAF LOGISTICS GMBH\", \"date\": \"2024-09-14\", \"total\": 11007.04, \"currency\": \"GBP\"}",
+   "n_tokens": 49,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 39.58402550779283,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"COPPERLEAF LOGISTICS GMBH\", \"date\": \"2024-09-14\", \"total\": 11007.04, \"currency\": \"GBP\"}",
+   "n_tokens": 49,
+   "mask_ms_per_tok": 0.04560549800493279,
+   "ms_per_tok": 49.705494062176776,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 66,
+  "unconstrained": {
+   "text": "{\"vendor\": \"BLUEBIRD ENERGY INC\", \"date\": \"2024-02-03\", \"total\": 26049.99, \"currency\": \"USD\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 39.940821954091504,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"BLUEBIRD ENERGY INC\", \"date\": \"2024-02-03\", \"total\": 26049.99, \"currency\": \"USD\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.029907223175872456,
+   "ms_per_tok": 39.160981070546605,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 67,
+  "unconstrained": {
+   "text": "{\"vendor\": \"ORION HARDWARE LTD\", \"date\": \"2024-01-02\", \"total\": 196.19, \"currency\": \"USD\"}",
+   "n_tokens": 42,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 53.18456249577658,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"ORION HARDWARE LTD\", \"date\": \"2024-01-02\", \"total\": 196.19, \"currency\": \"USD\"}",
+   "n_tokens": 42,
+   "mask_ms_per_tok": 0.04882250158559708,
+   "ms_per_tok": 40.42185517027974,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 68,
+  "unconstrained": {
+   "text": "{\"vendor\": \"GRANITE LABS LTD\", \"date\": \"2023-02-22\", \"total\": 3015.04, \"currency\": \"INR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 38.977000929622186,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"GRANITE LABS LTD\", \"date\": \"2023-02-22\", \"total\": 3015.04, \"currency\": \"INR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.031100953411724832,
+   "ms_per_tok": 44.07142962122129,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 69,
+  "unconstrained": {
+   "text": "{\"vendor\": \"JUNIPER TEXTILES\", \"date\": \"2023-11-20\", \"total\": 15693.23, \"currency\": \"USD\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 39.40554999539422,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"JUNIPER TEXTILES\", \"date\": \"2023-11-20\", \"total\": 15693.23, \"currency\": \"USD\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.03749633000956641,
+   "ms_per_tok": 39.7739407295982,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 70,
+  "unconstrained": {
+   "text": "{\"vendor\": \"SUMMIT ANALYTICS LLC\", \"date\": \"2023-12-27\", \"total\": 31039.75, \"currency\": \"EUR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 42.72358426824212,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"SUMMIT ANALYTICS LLC\", \"date\": \"2023-12-27\", \"total\": 31039.75, \"currency\": \"EUR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.04569531625343694,
+   "ms_per_tok": 41.18054259775413,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 71,
+  "unconstrained": {
+   "text": "{\"vendor\": \"NORTHWIND SUPPLIES LTD\", \"date\": \"2023-04-25\", \"total\": 19112.14, \"currency\": \"EUR\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 36.949508848223594,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"NORTHWIND SUPPLIES LTD\", \"date\": \"2023-04-25\", \"total\": 19112.14, \"currency\": \"EUR\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.03481820780546107,
+   "ms_per_tok": 37.61914627567092,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 72,
+  "unconstrained": {
+   "text": "{\"vendor\": \"PINECREST LABS GMBH\", \"date\": \"2023-08-19\", \"total\": 13081.06, \"currency\": \"INR\"}",
+   "n_tokens": 49,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 43.66255611922516,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"PINECREST LABS GMBH\", \"date\": \"2023-08-19\", \"total\": 13081.06, \"currency\": \"INR\"}",
+   "n_tokens": 49,
+   "mask_ms_per_tok": 0.040756894883756736,
+   "ms_per_tok": 40.66937330787127,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 73,
+  "unconstrained": {
+   "text": "{\"vendor\": \"BLUEBIRD ANALYTICS\", \"date\": \"2024-06-02\", \"total\": 8110.61, \"currency\": \"USD\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 34.30664867945862,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"BLUEBIRD ANALYTICS\", \"date\": \"2024-06-02\", \"total\": 8110.61, \"currency\": \"USD\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0438322895206511,
+   "ms_per_tok": 52.78572348073464,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 74,
+  "unconstrained": {
+   "text": "{\"vendor\": \"BLUEBIRD PRINT WORKS INC\", \"date\": \"2023-07-01\", \"total\": 16417.34, \"currency\": \"GBP\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 41.74048824073828,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"BLUEBIRD PRINT WORKS INC\", \"date\": \"2023-07-01\", \"total\": 16417.34, \"currency\": \"GBP\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.03336217639076969,
+   "ms_per_tok": 47.90572917250835,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 75,
+  "unconstrained": {
+   "text": "{\"vendor\": \"COPPERLEAF HARDWARE PVT LTD\", \"date\": \"2024-07-21\", \"total\": 5440.19, \"currency\": \"EUR\"}",
+   "n_tokens": 48,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 38.23632812418509,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"COPPERLEAF HARDWARE PVT LTD\", \"date\": \"2024-07-21\", \"total\": 5440.19, \"currency\": \"EUR\"}",
+   "n_tokens": 48,
+   "mask_ms_per_tok": 0.03844097470088551,
+   "ms_per_tok": 39.046898435723655,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 76,
+  "unconstrained": {
+   "text": "{\"vendor\": \"WILLOW FOODS LLC\", \"date\": \"2023-12-17\", \"total\": 22469.86, \"currency\": \"GBP\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 51.414896289093626,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"WILLOW FOODS LLC\", \"date\": \"2023-12-17\", \"total\": 22469.86, \"currency\": \"GBP\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.054503666857878365,
+   "ms_per_tok": 40.98359999867777,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 77,
+  "unconstrained": {
+   "text": "{\"vendor\": \"HARBOR ENERGY\", \"date\": \"2023-07-29\", \"total\": 6324.79, \"currency\": \"USD\"}",
+   "n_tokens": 42,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 51.65665971470021,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"HARBOR ENERGY\", \"date\": \"2023-07-29\", \"total\": 6324.79, \"currency\": \"USD\"}",
+   "n_tokens": 42,
+   "mask_ms_per_tok": 0.03237204094018255,
+   "ms_per_tok": 39.25255256971078,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 78,
+  "unconstrained": {
+   "text": "{\"vendor\": \"REDWOOD FREIGHT GMBH\", \"date\": \"2023-08-23\", \"total\": 13061.85, \"currency\": \"EUR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 38.78413043592287,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"REDWOOD FREIGHT GMBH\", \"date\": \"2023-08-23\", \"total\": 13061.85, \"currency\": \"EUR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.03860605394710665,
+   "ms_per_tok": 37.441483698785305,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 79,
+  "unconstrained": {
+   "text": "{\"vendor\": \"JUNIPER HARDWARE LLC\", \"date\": \"2024-03-27\", \"total\": 2772.79, \"currency\": \"USD\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 26.996869448986317,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"JUNIPER HARDWARE LLC\", \"date\": \"2024-03-27\", \"total\": 2772.79, \"currency\": \"USD\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.04585750607980622,
+   "ms_per_tok": 39.31437131120927,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 80,
+  "unconstrained": {
+   "text": "{\"vendor\": \"GRANITE TEXTILES\", \"date\": \"2024-02-08\", \"total\": 21992.31, \"currency\": \"INR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 41.85221944418218,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"GRANITE TEXTILES\", \"date\": \"2024-02-08\", \"total\": 21992.31, \"currency\": \"INR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.04907118984394603,
+   "ms_per_tok": 46.6518916707072,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 81,
+  "unconstrained": {
+   "text": "{\"vendor\": \"WILLOW TEXTILES LTD\", \"date\": \"2023-09-29\", \"total\": 1633.60, \"currency\": \"INR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 44.05569722358551,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"WILLOW TEXTILES LTD\", \"date\": \"2023-09-29\", \"total\": 1633.60, \"currency\": \"INR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.06093420088291168,
+   "ms_per_tok": 54.74881298012204,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 82,
+  "unconstrained": {
+   "text": "{\"vendor\": \"ORION SUPPLIES LTD\", \"date\": \"2024-02-19\", \"total\": 6253.24, \"currency\": \"INR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 44.1008898222612,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"ORION SUPPLIES LTD\", \"date\": \"2024-02-19\", \"total\": 6253.24, \"currency\": \"INR\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.05728339569436179,
+   "ms_per_tok": 39.76431389132308,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 83,
+  "unconstrained": {
+   "text": "{\"vendor\": \"PINECREST LABS INC\", \"date\": \"2023-11-08\", \"total\": 22478.12, \"currency\": \"EUR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 24.68476178246024,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"PINECREST LABS INC\", \"date\": \"2023-11-08\", \"total\": 22478.12, \"currency\": \"EUR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.04001708863222081,
+   "ms_per_tok": 28.403936586666692,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 84,
+  "unconstrained": {
+   "text": "{\"vendor\": \"VERTEX DESIGN CO LLC\", \"date\": \"2023-06-02\", \"total\": 20296.69, \"currency\": \"INR\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 24.830705496821214,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"VERTEX DESIGN CO LLC\", \"date\": \"2023-06-02\", \"total\": 20296.69, \"currency\": \"INR\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.04114476244219325,
+   "ms_per_tok": 39.85259470275857,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 85,
+  "unconstrained": {
+   "text": "{\"vendor\": \"PINECREST LOGISTICS\", \"date\": \"2024-01-29\", \"total\": 18170.56, \"currency\": \"INR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 41.654975543244056,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"PINECREST LOGISTICS\", \"date\": \"2024-01-29\", \"total\": 18170.56, \"currency\": \"INR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.03762135747820139,
+   "ms_per_tok": 41.0369003707867,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 86,
+  "unconstrained": {
+   "text": "{\"vendor\": \"ORION ENERGY INC\", \"date\": \"2023-07-02\", \"total\": 19330.19, \"currency\": \"USD\"}",
+   "n_tokens": 43,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 49.19156588094179,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"ORION ENERGY INC\", \"date\": \"2023-07-02\", \"total\": 19330.19, \"currency\": \"USD\"}",
+   "n_tokens": 43,
+   "mask_ms_per_tok": 0.0397585776396269,
+   "ms_per_tok": 40.02115697340044,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 87,
+  "unconstrained": {
+   "text": "{\"vendor\": \"ORION SUPPLIES PVT LTD\", \"date\": \"2024-09-28\", \"total\": 21627.7, \"currency\": \"INR\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 39.845017726196254,
+   "valid": false,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"ORION SUPPLIES PVT LTD\", \"date\": \"2024-09-28\", \"total\": 21627.70, \"currency\": \"INR\"}",
+   "n_tokens": 48,
+   "mask_ms_per_tok": 0.03729070886038244,
+   "ms_per_tok": 50.39517275387576,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 88,
+  "unconstrained": {
+   "text": "{\"vendor\": \"NORTHWIND DESIGN CO INC\", \"date\": \"2024-01-12\", \"total\": 1772.14, \"currency\": \"GBP\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 42.27011944167316,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"NORTHWIND DESIGN CO INC\", \"date\": \"2024-01-12\", \"total\": 1772.14, \"currency\": \"GBP\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.036196338219775095,
+   "ms_per_tok": 39.97234722288946,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 89,
+  "unconstrained": {
+   "text": "{\"vendor\": \"SUMMIT PRINT WORKS GMBH\", \"date\": \"2024-06-04\", \"total\": 21525.2, \"currency\": \"USD\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 52.4532662998156,
+   "valid": false,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"SUMMIT PRINT WORKS GMBH\", \"date\": \"2024-06-04\", \"total\": 21525.20, \"currency\": \"USD\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.03911965982394015,
+   "ms_per_tok": 50.66797517220232,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 90,
+  "unconstrained": {
+   "text": "{\"vendor\": \"GRANITE HARDWARE LTD\", \"date\": \"2024-02-04\", \"total\": 26503.83, \"currency\": \"USD\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 39.61664722301066,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"GRANITE HARDWARE LTD\", \"date\": \"2024-02-04\", \"total\": 26503.83, \"currency\": \"USD\"}",
+   "n_tokens": 45,
+   "mask_ms_per_tok": 0.03927406441006395,
+   "ms_per_tok": 62.38407871375481,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 91,
+  "unconstrained": {
+   "text": "{\"vendor\": \"HARBOR SUPPLIES LLC\", \"date\": \"2023-12-18\", \"total\": 12721.78, \"currency\": \"USD\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 39.16458060721988,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"HARBOR SUPPLIES LLC\", \"date\": \"2023-12-18\", \"total\": 12721.78, \"currency\": \"USD\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.04399640222444483,
+   "ms_per_tok": 49.70426902012981,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 92,
+  "unconstrained": {
+   "text": "{\"vendor\": \"SUMMIT ANALYTICS PVT LTD\", \"date\": \"2024-07-09\", \"total\": 34680.32, \"currency\": \"INR\"}",
+   "n_tokens": 48,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 42.727394102257676,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"SUMMIT ANALYTICS PVT LTD\", \"date\": \"2024-07-09\", \"total\": 34680.32, \"currency\": \"INR\"}",
+   "n_tokens": 48,
+   "mask_ms_per_tok": 0.05564847378991544,
+   "ms_per_tok": 55.61781597983403,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 93,
+  "unconstrained": {
+   "text": "{\"vendor\": \"WILLOW FREIGHT\", \"date\": \"2023-11-20\", \"total\": 12504.56, \"currency\": \"GBP\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 46.69359090886164,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"WILLOW FREIGHT\", \"date\": \"2023-11-20\", \"total\": 12504.56, \"currency\": \"GBP\"}",
+   "n_tokens": 44,
+   "mask_ms_per_tok": 0.050139131913469595,
+   "ms_per_tok": 50.01185038550334,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": false,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 94,
+  "unconstrained": {
+   "text": "{\"vendor\": \"HARBOR ANALYTICS GMBH\", \"date\": \"2024-04-20\", \"total\": 2923.04, \"currency\": \"EUR\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 51.68090425828036,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"HARBOR ANALYTICS GMBH\", \"date\": \"2024-04-20\", \"total\": 2923.04, \"currency\": \"EUR\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.056373227902866425,
+   "ms_per_tok": 77.22158423387148,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 95,
+  "unconstrained": {
+   "text": "{\"vendor\": \"NORTHWIND FREIGHT LLC\", \"date\": \"2024-06-27\", \"total\": 6576.00, \"currency\": \"INR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 50.89083514884924,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"NORTHWIND FREIGHT LLC\", \"date\": \"2024-06-27\", \"total\": 6576.00, \"currency\": \"INR\"}",
+   "n_tokens": 46,
+   "mask_ms_per_tok": 0.0640226062387228,
+   "ms_per_tok": 76.21484238694867,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 96,
+  "unconstrained": {
+   "text": "{\"vendor\": \"HARBOR DESIGN CO GMBH\", \"date\": \"2023-10-13\", \"total\": 21443.30, \"currency\": \"EUR\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 51.71538474771412,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"HARBOR DESIGN CO GMBH\", \"date\": \"2023-10-13\", \"total\": 21443.30, \"currency\": \"EUR\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.07294059453650992,
+   "ms_per_tok": 53.85517906595735,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 97,
+  "unconstrained": {
+   "text": "{\"vendor\": \"JUNIPER ANALYTICS LTD\", \"date\": \"2023-05-02\", \"total\": 3454.61, \"currency\": \"INR\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 52.831278360904534,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"JUNIPER ANALYTICS LTD\", \"date\": \"2023-05-02\", \"total\": 3454.61, \"currency\": \"INR\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.09405852216196821,
+   "ms_per_tok": 60.632761513338764,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 98,
+  "unconstrained": {
+   "text": "{\"vendor\": \"BLUEBIRD CONSULTING PVT LTD\", \"date\": \"2024-07-19\", \"total\": 8219.78, \"currency\": \"USD\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 49.349117915126236,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"BLUEBIRD CONSULTING PVT LTD\", \"date\": \"2024-07-19\", \"total\": 8219.78, \"currency\": \"USD\"}",
+   "n_tokens": 47,
+   "mask_ms_per_tok": 0.0644042156636715,
+   "ms_per_tok": 49.13257357684222,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ },
+ {
+  "id": 99,
+  "unconstrained": {
+   "text": "{\"vendor\": \"TIDEWATER LOGISTICS PVT LTD\", \"date\": \"2023-08-11\", \"total\": 41340.08, \"currency\": \"EUR\"}",
+   "n_tokens": 48,
+   "mask_ms_per_tok": 0.0,
+   "ms_per_tok": 54.23987673323912,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  },
+  "indexed": {
+   "text": "{\"vendor\": \"TIDEWATER LOGISTICS PVT LTD\", \"date\": \"2023-08-11\", \"total\": 41340.08, \"currency\": \"EUR\"}",
+   "n_tokens": 48,
+   "mask_ms_per_tok": 0.04917352634947747,
+   "ms_per_tok": 42.37252952104124,
+   "valid": true,
+   "fields": {
+    "vendor": true,
+    "date": true,
+    "total": true,
+    "currency": true
+   }
+  }
+ }
+]

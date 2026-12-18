@@ -19,6 +19,17 @@ def ci95(x):
     return m, m - Z95 * se, m + Z95 * se
 
 
+def wilson_ci(x):
+    """95% Wilson score interval for a proportion of 0/1 outcomes: stays inside [0, 1]
+    and behaves at 0% or 100%, where the normal approximation breaks down."""
+    x = np.asarray(x, float)
+    n, p = len(x), x.mean()
+    denom = 1 + Z95 ** 2 / n
+    centre = (p + Z95 ** 2 / (2 * n)) / denom
+    half = Z95 * np.sqrt(p * (1 - p) / n + Z95 ** 2 / (4 * n ** 2)) / denom
+    return p, centre - half, centre + half
+
+
 def paired_diff(a, b):
     """System A minus system B on the same questions (Miller Sec. 4).
     Returns (mean diff, se, lo, hi, correlation of a and b). Pairing removes the
@@ -72,7 +83,7 @@ if __name__ == "__main__":  # quick self-test
     rng = np.random.default_rng(0)
     a = rng.random(500) < 0.7
     b = a ^ (rng.random(500) < 0.1)
-    print("A:", fmt(*ci95(a)), " B:", fmt(*ci95(b)))
+    print("A:", fmt(*ci95(a)), " B:", fmt(*ci95(b)), " Wilson 10/10:", fmt(*wilson_ci(np.ones(10))))
     m, se, lo, hi, c = paired_diff(a, b)
     print(f"paired A-B: {m:+.3f} [{lo:+.3f}, {hi:+.3f}], corr {c:.2f}")
     q = np.repeat(np.arange(100), 5)

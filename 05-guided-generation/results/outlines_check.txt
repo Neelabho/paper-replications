@@ -1,0 +1,5 @@
+285/452 steps have identical allowed-token sets (EOS excluded) over 10 paths.
+Tokens only my index allows: 0 []
+Tokens only Outlines allows: 55 ['Ù', 'Û', 'ß', 'à', 'á', 'ê', 'ï', 'ð', 'ï¼', 'à¹', 'Ġê', 'ðŁ', 'ĠðŁ', 'à¥', 'ï¼ĳ']
+Every path ends in a final state under both indexes.
+7526/7526 (step, token) cases that only Outlines allows are non-ASCII Unicode decimal digits or their first bytes (optionally after a space): Outlines' \d is Unicode, interegular's is [0-9].

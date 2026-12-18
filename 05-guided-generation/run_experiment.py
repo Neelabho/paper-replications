@@ -16,7 +16,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent))
-from common.stats import ci95, fmt  # noqa: E402
+from common.stats import fmt, wilson_ci  # noqa: E402
 from fsm import RegexFSM, allowed_naive, build_index, token_strings  # noqa: E402
 
 MODEL = "Qwen/Qwen3-1.7B"
@@ -95,6 +95,10 @@ def score(text, truth):
 def main():
     global fsm
     OUT.mkdir(exist_ok=True)
+    if "--table-only" in sys.argv:
+        prev = json.loads((OUT / "summary.json").read_text())
+        return write_table(json.loads((OUT / "outputs.json").read_text()), prev["build_s"], prev["vocab_s"],
+                           prev["n_states"], prev["n_entries"], 151669)
     invoices = json.loads((HERE / "data" / "invoices.json").read_text())
     tok = AutoTokenizer.from_pretrained(MODEL)
     model = AutoModelForCausalLM.from_pretrained(MODEL, dtype=torch.float16).to(device).eval()
@@ -141,6 +145,10 @@ def main():
 
     (OUT / "outputs.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False))
     (OUT / "constrained_token_paths.json").write_text(json.dumps(dict(regex=INVOICE_RE, model=MODEL, paths=paths)))
+    write_table(rows, build_s, vocab_s, len(index), n_entries, len(vocab))
+
+
+def write_table(rows, build_s, vocab_s, n_states, n_entries, n_vocab):
 
     md = ["| Method | n | Valid output % (95% CI) | Vendor % | Date % | Total % | Currency % | "
           "All 4 fields % | Mask ms/token | Total ms/token |", "|---|---|---|---|---|---|---|---|---|---|"]
@@ -153,16 +161,16 @@ def main():
         tok_w = np.array([r["n_tokens"] for r in rs], float)
         mask_ms = float(np.average([r["mask_ms_per_tok"] for r in rs], weights=tok_w))
         tot_ms = float(np.average([r["ms_per_tok"] for r in rs], weights=tok_w))
-        summary[name] = dict(n=len(rs), valid=ci95(valid), fields={k: ci95(v) for k, v in f.items()},
-                             all=ci95(allf), mask_ms=mask_ms, total_ms=tot_ms)
-        md.append(f"| {name} | {len(rs)} | {fmt(*ci95(valid))} | " +
-                  " | ".join(fmt(*ci95(f[k])) for k in f) + f" | {fmt(*ci95(allf))} | {mask_ms:.2f} | {tot_ms:.1f} |")
+        summary[name] = dict(n=len(rs), valid=wilson_ci(valid), fields={k: wilson_ci(v) for k, v in f.items()},
+                             all=wilson_ci(allf), mask_ms=mask_ms, total_ms=tot_ms)
+        md.append(f"| {name} | {len(rs)} | {fmt(*wilson_ci(valid))} | " +
+                  " | ".join(fmt(*wilson_ci(f[k])) for k in f) + f" | {fmt(*wilson_ci(allf))} | {mask_ms:.2f} | {tot_ms:.1f} |")
     same = [r["naive_equals_indexed"] for r in rows if "naive_equals_indexed" in r]
-    md += ["", f"Index build (one-time): {build_s:.1f} s for {len(index)} live states x {len(vocab)} tokens "
+    md += ["", f"Index build (one-time): {build_s:.1f} s for {n_states} live states x {n_vocab} tokens "
            f"({n_entries} allowed (state, token) pairs); decoding the vocabulary took {vocab_s:.1f} s. "
            f"Naive and indexed masks produced identical text on {sum(same)}/{len(same)} invoices. "
            f"Masking speed-up per token: {summary['naive']['mask_ms'] / summary['indexed']['mask_ms']:.0f}x."]
-    summary.update(build_s=build_s, vocab_s=vocab_s, n_states=len(index), n_entries=n_entries,
+    summary.update(build_s=build_s, vocab_s=vocab_s, n_states=n_states, n_entries=n_entries,
                    naive_equals_indexed=f"{sum(same)}/{len(same)}")
     (OUT / "summary.json").write_text(json.dumps(summary, indent=1, default=float))
     (OUT / "table.md").write_text("\n".join(md) + "\n")
