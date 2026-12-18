@@ -9,3 +9,7 @@ qwen3:8b: 281 pairs, 682 calls, 682 to do
   121/682  5.7s/call  eta 54 min
 /opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
   warnings.warn('resource_tracker: There appear to be %d '
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+qwen3:8b: 281 pairs, 682 calls, 552 to do
+  1/552  6.1s/call  eta 56 min
+  21/552  3.8s/call  eta 33 min
