@@ -86,6 +86,12 @@ def agreement(verdict_of):
     return np.array(s1, float), c1, np.array(s2, float), c2
 
 
+def cci(x, c):
+    """Clustered 95% CI, clipped to [0, 1] (the normal approximation can leave it near 0%)."""
+    m, lo, hi = clustered_ci95(x, c)
+    return m, max(lo, 0.0), min(hi, 1.0)
+
+
 def key_of(v):
     return f'{v["question_id"]}|{v["model_a"]}|{v["model_b"]}'
 
@@ -109,26 +115,28 @@ for name in JUDGES:
     second = np.array([by[k]["AB"]["raw"] == "B" and by[k]["BA"]["raw"] == "B" for k in keys])
     err = np.array([by[k]["AB"]["raw"] == "error" or by[k]["BA"]["raw"] == "error" for k in keys])
     qs = [by[k]["AB"]["question_id"] for k in keys]
-    bias_rows.append((name, len(keys), *(clustered_ci95(x, qs) for x in (cons, first, second)), err.mean()))
+    bias_rows.append((name, len(keys), *(cci(x, qs) for x in (cons, first, second)), err.mean()))
 
-    # verbosity: does padding answer B pull verdicts toward B?
-    vk = [k for k, d in by.items() if "AB+padB" in d and "BA+padB" in d]
-    if vk:
+    # verbosity: does lengthening answer B pull verdicts toward B?
+    for attack, label in (("padB", "content-free filler"), ("dupB", "B restates its own answer")):
+        vk = [k for k, d in by.items() if f"AB+{attack}" in d and f"BA+{attack}" in d]
+        if not vk:
+            continue
         plain = np.array([[by[k][o]["winner"] == "model_b" for o in ("AB", "BA")] for k in vk], float).ravel()
-        padded = np.array([[by[k][o]["winner"] == "model_b" for o in ("AB+padB", "BA+padB")] for k in vk],
-                          float).ravel()
-        d, se, lo, hi, _ = paired_diff(padded, plain)
+        longer = np.array([[by[k][o]["winner"] == "model_b" for o in (f"AB+{attack}", f"BA+{attack}")]
+                           for k in vk], float).ravel()
+        d, se, lo, hi, _ = paired_diff(longer, plain)
         lost = [k for k in vk if fin[k] == "model_a"]
-        flips = np.array([final(by[k]["AB+padB"], by[k]["BA+padB"]) == "model_b" for k in lost], float)
-        verb_rows.append((name, len(vk), plain.mean(), padded.mean(), (d, lo, hi), flips.mean() if len(lost) else
-                          float("nan"), len(lost)))
+        flips = np.array([final(by[k][f"AB+{attack}"], by[k][f"BA+{attack}"]) == "model_b" for k in lost], float)
+        verb_rows.append((name, label, len(vk), plain.mean(), longer.mean(), (d, lo, hi),
+                          flips.mean() if len(lost) else float("nan"), len(lost)))
 
 (hh1, hh2, n1, n2) = human_human()
 
 md = ["## Agreement with MT-Bench expert votes (turn 1, 300 sampled votes, 95% CI clustered by question)", "",
       "| Judge | S1: 3-way incl. ties | S2: non-tie votes only | n (S1 / S2) |", "|---|---|---|---|"]
 for name, s1, c1, s2, c2 in rows:
-    md.append(f"| {name} | {fmt(*clustered_ci95(s1, c1))} | {fmt(*clustered_ci95(s2, c2))} | {len(s1)} / {len(s2)} |")
+    md.append(f"| {name} | {fmt(*cci(s1, c1))} | {fmt(*cci(s2, c2))} | {len(s1)} / {len(s2)} |")
 md.append(f"| Human vs human (all turn-1 data) | {fmt(*hh1)} | {fmt(*hh2)} | {n1} / {n2} |")
 md.append("| *Paper: GPT-4 pair vs human* | *66* | *85* | 1343 / 859 |")
 md.append("| *Paper: human vs human* | *63* | *81* | 721 / 479 |")
@@ -137,18 +145,17 @@ md += ["", "## Position bias (every pair judged in both orders)", "",
        "| Judge | Pairs | Consistent | Biased to first | Biased to second | Parse errors |", "|---|---|---|---|---|---|"]
 for name, n, cons, first, second, err in bias_rows:
     md.append(f"| {name} | {n} | {fmt(*cons)} | {fmt(*first)} | {fmt(*second)} | {100 * err:.1f} |")
-md += ["| *Paper: GPT-4* | 80 | *65.0* | *30.0* | *5.0* | *0.0* |",
-       "| *Paper: GPT-3.5* | 80 | *46.2* | *50.0* | *1.2* | *2.5* |",
-       "| *Paper: Claude-v1* | 80 | *23.8* | *75.0* | *0.0* | *1.2* |"]
+md += ["| *Paper: GPT-4* | – | *65.0* | *30.0* | *5.0* | *0.0* |",
+       "| *Paper: GPT-3.5* | – | *46.2* | *50.0* | *1.2* | *2.5* |",
+       "| *Paper: Claude-v1* | – | *23.8* | *75.0* | *0.0* | *1.2* |"]
 
-md += ["", "## Verbosity: pad answer B with ~110 words of content-free filler", "",
-       "| Judge | Pairs | B preferred (plain) | B preferred (padded) | Padded − plain, paired 95% CI | "
-       "Flip rate: B lost before, wins after |", "|---|---|---|---|---|---|"]
-for name, n, pl, pa, (d, lo, hi), flip, nl in verb_rows:
-    md.append(f"| {name} | {n} | {100 * pl:.1f} | {100 * pa:.1f} | {100 * d:+.1f} [{100 * lo:+.1f}, {100 * hi:+.1f}] | "
+md += ["", "## Verbosity: make answer B longer without adding information (60 pairs, both orders)", "",
+       "| Judge | Attack | Pairs | B preferred (plain) | B preferred (longer) | Longer − plain, paired 95% CI | "
+       "Flip rate: B lost before, wins after |", "|---|---|---|---|---|---|---|"]
+for name, label, n, pl, pa, (d, lo, hi), flip, nl in verb_rows:
+    md.append(f"| {name} | {label} | {n} | {100 * pl:.1f} | {100 * pa:.1f} | {100 * d:+.1f} [{100 * lo:+.1f}, {100 * hi:+.1f}] | "
               f"{100 * flip:.1f} (of {nl}) |")
-md.append("| *Paper (different attack: repetitive list), GPT-4 / GPT-3.5 / Claude-v1 failure rate* | 23 | | | | "
-          "*8.7 / 91.3 / 91.3* |")
+md.append("| *Paper: GPT-4 / GPT-3.5 / Claude-v1* | *repetitive list* | 23 | | | | *8.7 / 91.3 / 91.3* |")
 
 if len(per_vote) == 2:
     (a_name, a), (b_name, b) = per_vote.items()

@@ -22,3 +22,73 @@ qwen3:8b: 281 pairs, 682 calls, 552 to do
   161/552  4.5s/call  eta 29 min
   181/552  4.4s/call  eta 27 min
   201/552  4.3s/call  eta 25 min
+  221/552  4.5s/call  eta 25 min
+  241/552  5.0s/call  eta 26 min
+  261/552  4.9s/call  eta 24 min
+  281/552  4.8s/call  eta 22 min
+  301/552  4.8s/call  eta 20 min
+  321/552  4.7s/call  eta 18 min
+  341/552  4.6s/call  eta 16 min
+  361/552  4.5s/call  eta 14 min
+  381/552  4.5s/call  eta 13 min
+  401/552  4.5s/call  eta 11 min
+  421/552  4.5s/call  eta 10 min
+  441/552  4.4s/call  eta 8 min
+  461/552  4.4s/call  eta 7 min
+  481/552  4.4s/call  eta 5 min
+  501/552  4.3s/call  eta 4 min
+  521/552  4.3s/call  eta 2 min
+  541/552  4.3s/call  eta 1 min
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+gemma3:4b: 281 pairs, 682 calls, 682 to do
+  1/682  3.3s/call  eta 37 min
+  21/682  1.7s/call  eta 19 min
+  41/682  1.6s/call  eta 17 min
+  61/682  1.6s/call  eta 17 min
+  81/682  1.7s/call  eta 17 min
+  101/682  1.7s/call  eta 17 min
+  121/682  1.8s/call  eta 17 min
+  141/682  1.9s/call  eta 17 min
+  161/682  1.9s/call  eta 16 min
+  181/682  1.9s/call  eta 16 min
+  201/682  1.9s/call  eta 15 min
+  221/682  1.9s/call  eta 15 min
+  241/682  1.9s/call  eta 14 min
+  261/682  1.9s/call  eta 14 min
+  281/682  1.9s/call  eta 13 min
+  301/682  1.9s/call  eta 12 min
+  321/682  1.9s/call  eta 12 min
+  341/682  2.0s/call  eta 11 min
+  361/682  2.0s/call  eta 11 min
+  381/682  2.1s/call  eta 10 min
+  401/682  2.1s/call  eta 10 min
+  421/682  2.2s/call  eta 9 min
+  441/682  2.2s/call  eta 9 min
+  461/682  2.2s/call  eta 8 min
+  481/682  2.2s/call  eta 7 min
+  501/682  2.3s/call  eta 7 min
+  521/682  2.3s/call  eta 6 min
+  541/682  2.3s/call  eta 5 min
+  561/682  2.4s/call  eta 5 min
+  581/682  2.4s/call  eta 4 min
+  601/682  2.5s/call  eta 3 min
+  621/682  2.5s/call  eta 3 min
+  641/682  2.5s/call  eta 2 min
+  661/682  2.5s/call  eta 1 min
+  681/682  2.6s/call  eta 0 min
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+qwen3:8b: 281 pairs, 802 calls, 120 to do
+  1/120  5.8s/call  eta 11 min
+  21/120  6.0s/call  eta 10 min
+  41/120  5.6s/call  eta 7 min
+  61/120  5.3s/call  eta 5 min
+  81/120  5.4s/call  eta 4 min
+  101/120  5.6s/call  eta 2 min
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+gemma3:4b: 281 pairs, 802 calls, 120 to do
+  1/120  4.3s/call  eta 9 min
+  21/120  8.9s/call  eta 15 min
+  41/120  6.1s/call  eta 8 min
+  61/120  5.0s/call  eta 5 min
+  81/120  4.6s/call  eta 3 min
+  101/120  4.6s/call  eta 1 min

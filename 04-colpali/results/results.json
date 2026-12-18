@@ -1,0 +1,31 @@
+{
+ "n_queries": 500,
+ "n_pages": 500,
+ "bm25": [
+  0.2994692105274974,
+  0.26021522740874437,
+  0.3378426161998226
+ ],
+ "colpali": [
+  0.5262703264571954,
+  0.485746193228686,
+  0.5656716239153295
+ ],
+ "paired_diff": [
+  0.22680111592969807,
+  0.19213856683697852,
+  0.26146366502241764
+ ],
+ "maxsim_vs_library_max_abs_diff": 3.814697265625e-06,
+ "maxsim_vs_library_same_top1": 1.0,
+ "sec_per_page": 5.901838475704193,
+ "recall_at_1": {
+  "bm25": 0.266,
+  "colpali": 0.444
+ },
+ "storage": {
+  "colpali_vectors_per_page": 1031.0,
+  "colpali_bytes_per_page_fp16": 263936.0,
+  "single_vector_bytes_fp16": 256
+ }
+}

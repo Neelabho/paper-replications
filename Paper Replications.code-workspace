@@ -1,0 +1,13 @@
+{
+  "folders": [
+    { "name": "Replications (main env: papers 1, 2, 3, 5)", "path": "." },
+    { "name": "Paper 4: ColPali (own env)", "path": "04-colpali" },
+    { "name": "Paper 5: Outlines cross-check (own env)", "path": "05-guided-generation/outlines-check" },
+    { "name": "Tooling: Pages write-ups (own env)", "path": "tooling/pages-docs" }
+  ],
+  "settings": {
+    "files.exclude": { "**/.cache": true, "**/__pycache__": true, "**/.build": true },
+    "search.exclude": { "**/.venv": true, "**/.cache": true, "**/results/*.json": true },
+    "python.terminal.activateEnvironment": true
+  }
+}

@@ -1,0 +1,26 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+500 queries over 500 unique pages
+BM25 nDCG@5: 29.9 [26.1, 33.8]
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [03:02<03:02, 182.90s/it]Fetching 2 files: 100%|██████████| 2/2 [08:01<00:00, 251.18s/it]Fetching 2 files: 100%|██████████| 2/2 [08:01<00:00, 240.94s/it]
+Loading weights:   0%|          | 0/605 [00:00<?, ?it/s]Loading weights:   1%|▏         | 9/605 [00:00<00:13, 45.82it/s]Loading weights:   8%|▊         | 49/605 [00:00<00:03, 155.38it/s]Loading weights:  11%|█         | 66/605 [00:00<00:04, 117.63it/s]Loading weights:  19%|█▉        | 117/605 [00:00<00:02, 182.27it/s]Loading weights:  27%|██▋       | 161/605 [00:00<00:02, 191.42it/s]Loading weights:  30%|██▉       | 181/605 [00:01<00:02, 170.58it/s]Loading weights: 100%|██████████| 605/605 [00:01<00:00, 536.24it/s]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 64798.57it/s]
+  pages 4/500  8s
+  pages 44/500  230s
+  pages 84/500  457s
+  pages 124/500  664s
+  pages 164/500  929s
+  pages 204/500  1170s
+  pages 244/500  1425s
+  pages 284/500  1705s
+  pages 324/500  2035s
+  pages 364/500  2328s
+  pages 404/500  2594s
+  pages 444/500  2768s
+  pages 484/500  2900s
+| Retriever | nDCG@5 (bootstrap 95% CI) | Recall@1 | Paper's DocVQA nDCG@5 |
+|---|---|---|---|
+| BM25 on Tesseract OCR (mine) | 29.9 [26.0, 33.8] | 26.6 | 36.8 (BM25 on Unstructured+OCR) |
+| ColPali v1.3 + my MaxSim | 52.6 [48.6, 56.6] | 44.4 | 54.4 (ColPali v1.0) |
+
+ColPali − BM25, paired: +22.7 points [+19.2, +26.1]. My MaxSim vs `colpali-engine` scorer: max |diff| 0.0000, same top-1 page on 100% of 50 queries. Embedding speed 5.90 s/page on mps. Index size: 1031 vectors x 128 dims per page = 258 KB (fp16) vs 0.25 KB for one 128-d vector.
+ColPali-only wins: 78, BM25-only wins: 2

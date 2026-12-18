@@ -1,0 +1,86 @@
+{
+ "n_wins": 78,
+ "n_losses": 2,
+ "examples": [
+  {
+   "i": 5,
+   "query": "Which meeting is expected to have the highest ' attendance ' ?",
+   "page": "ysbw0217",
+   "bm25_rank": 83,
+   "ocr_snippet": "Agenda for Menopausal Health Publication Management Meeting April 2004, 10:30 AM-12:00 PM, CVCRES5101 VIII. Upcoming Meetings and Deadlines Meeting Meeting Date | Submission Attendance Original Deadline (Total N, Material Needed Specialties) NAMS - North American Oct. 7-9, 2004 4/30 1,500 Yes Menopa",
+   "ocr_words": 174
+  },
+  {
+   "i": 8,
+   "query": "What is No. 2-26 of subheading H ?",
+   "page": "kkwg0227",
+   "bm25_rank": 8,
+   "ocr_snippet": "RESEARCH IN ANALYTICAL CHEMISTRY: No. 2-21: Analytical chemistry methodology and its application to medicaly and nutritional research No. 2- Development of new microtechniques and procedures for the evaluation of nutritional status VITAMINS IN NUTRITION: No. 2-26: Thiamine metabolism An investigatio",
+   "ocr_words": 113
+  },
+  {
+   "i": 10,
+   "query": "Which is the railways company?",
+   "page": "yjdv0228",
+   "bm25_rank": 42,
+   "ocr_snippet": "FORM VA-1 Vancouver Island Coach Lines Ltd. z RECEIPT ONLYO between © < VICTORIA AND vicrorifaiggort Adult Fare $505 Ne 66727 a3 The Company limits all baggage lia- bility in the event of loss or damage to $25.00, half fare $12.50.",
+   "ocr_words": 41
+  },
+  {
+   "i": 14,
+   "query": "What Tobacco brand of GPI is shown in the picture?",
+   "page": "znbx0223",
+   "bm25_rank": 6,
+   "ocr_snippet": "Inspired individuals share their story- what drove them to succeed against the odds and how they realized their goals. “The launch of three new brands has been the joint effort of everyone, right across the company. From buying the leaf, to the blend, the R&D, the processing, the packaging and final",
+   "ocr_words": 159
+  },
+  {
+   "i": 18,
+   "query": "Which year's Budget was this?",
+   "page": "grvv0228",
+   "bm25_rank": 59,
+   "ocr_snippet": "1980 Budget Page 4 1980 Grants & Contracts, Con't.. Abt - Headstart 1980 Total SCN-1 Grant (lab) 27,000 SCN 6,000 Admin: Costs 3,000 Travel 3,000 SCN-1 Grants 27,000 6. SCN-4 Iowa Department of Education 1980 Total Admin. Costs 6,500 Other 3,500 SCN 10,000 1980 TOTAL _100,100 SCN 50,6245 (Trav. 8,70",
+   "ocr_words": 56
+  },
+  {
+   "i": 19,
+   "query": "What is the order no. ?",
+   "page": "mfng0227",
+   "bm25_rank": 419,
+   "ocr_snippet": "40 OT CL PA73WBC44 Source: https:/Awww.industryd uments.ucsf.edu WOHL CLINIC 61",
+   "ocr_words": 10
+  },
+  {
+   "i": 20,
+   "query": "What is the fullform of AAN?",
+   "page": "fxbw0217",
+   "bm25_rank": 11,
+   "ocr_snippet": "Menopausal Health Publication Management June 13, 2001 10:00 — 11:30 AM, Conference Room #555-6B page 6 of 6 I. Upcoming Presentations/Publications IV. Women’s HOPE Publications Vv. Upcoming Data VI. PR Opportunities VII. Upcoming Meetings and Deadlines MEETING DATE DEADLINE ISGE — World Congress of",
+   "ocr_words": 147
+  },
+  {
+   "i": 30,
+   "query": "What is the number of live births for Alabama?",
+   "page": "lmyc0227",
+   "bm25_rank": 429,
+   "ocr_snippet": "| daobe [ Voke of | Yor d Welemek [Rae fa logon] Relic « rade @ el ive wey ue Sram Toye tminl ive Balks Rack be ui US| to 42) 556) 2st a le Msisihs Ges 2G sf 3, Gods | | | Bel. Glace | ha V Carding C Tenne sce a ays AXe fF ZL eee se be LN At ak bso at - 3 QL. shel o Cw a ee, a vot cle te ae wW a | :",
+   "ocr_words": 104
+  },
+  {
+   "i": 39,
+   "query": "Which work area is this related?",
+   "page": "trhk0037",
+   "bm25_rank": 24,
+   "ocr_snippet": "WORK AREA: 01 Product Technology KEY ACTIVITY: 01.04  Chemosensory Research COORDINATING GENTER: BéW GROUP COORDINATOR: Hugh Honeycutt PROJECT NUMBER: 01.04.04 PROJECT LEADER: N. Ayya, R. de Wijk TITLE: Perception of Menthol and Other Irritants OBJECTIVE; To characterize and understand the temporal,",
+   "ocr_words": 249
+  },
+  {
+   "i": 44,
+   "query": "Whose contact is given at the end?",
+   "page": "tynx0037",
+   "bm25_rank": 40,
+   "ocr_snippet": "The insert also sums up why Camel, and its specialty blends, stand apart: No other cigarette tastes like a Camel, because no other cigarette is blended like a Camel. We match the best Turkish and domestic tobaccos for a taste that has a distinctive flavor and world-class smoothness. Based on secrets",
+   "ocr_words": 293
+  }
+ ]
+}

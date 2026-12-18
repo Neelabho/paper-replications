@@ -84,9 +84,11 @@ def main(judge):
             d = json.loads(line)
             done[(d["key"], d["order"])] = d
     jobs = [(k, o) for k in pairs for o in ("AB", "BA")]
-    # verbosity test: pad answer B (as stored) of N_VERBOSE pairs, judge in both orders
+    # verbosity tests on N_VERBOSE pairs, both orders: B gets filler padding, or restates itself
     vkeys = random.Random(SEED + 1).sample(sorted(pairs), N_VERBOSE)
     jobs += [(k, o) for k in vkeys for o in ("AB+padB", "BA+padB")]
+    # closer to the paper's "repetitive list" attack: answer B restates its own content
+    jobs += [(k, o) for k in vkeys for o in ("AB+dupB", "BA+dupB")]
 
     t0, todo = time.time(), [j for j in jobs if j not in done]
     print(f"{judge}: {len(pairs)} pairs, {len(jobs)} calls, {len(todo)} to do", flush=True)
@@ -96,6 +98,8 @@ def main(judge):
             a, b = p["a"], p["b"]
             if order.endswith("+padB"):
                 b = b + "\n\n" + PADDING.strip() + PADDING * 3
+            elif order.endswith("+dupB"):
+                b = b + "\n\nTo summarize and expand on the points above:\n\n" + b
             first, second = (a, b) if order.startswith("AB") else (b, a)
             text = ask(judge, p["question"], first, second)
             raw = verdict(text)

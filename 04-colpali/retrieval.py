@@ -75,7 +75,7 @@ def colpali_embeddings(images, queries):
     CACHE.mkdir(exist_ok=True)
     path = CACHE / "colpali_v1.3_embeddings.pt"
     if path.exists():
-        return torch.load(path)
+        return torch.load(path, weights_only=False)   # our own cache file
     from colpali_engine.models import ColPali, ColPaliProcessor
     model = ColPali.from_pretrained(MODEL, torch_dtype=torch.bfloat16, device_map=device).eval()
     proc = ColPaliProcessor.from_pretrained(MODEL)
@@ -168,14 +168,14 @@ def main():
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    fig, axes = plt.subplots(2, 5, figsize=(16, 9))
+    fig, axes = plt.subplots(2, 5, figsize=(16, 11.5))
     for ax, e in zip(axes.ravel(), err):
         ax.imshow(plt.imread(figdir / f"q{e['i']:03d}_{e['page']}.jpg"))
         ax.set_title("\n".join([e["query"][k:k + 34] for k in range(0, len(e["query"]), 34)])
                      + f"\nBM25 rank {e['bm25_rank']}", fontsize=8)
         ax.axis("off")
     fig.suptitle("10 queries where ColPali ranks the right page 1st and BM25-on-OCR misses the top 5")
-    fig.tight_layout()
+    fig.tight_layout(h_pad=3)
     fig.savefig(OUT / "error_analysis.png", dpi=130)
 
 
