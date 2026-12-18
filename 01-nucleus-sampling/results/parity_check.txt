@@ -1,0 +1,6 @@
+4/5 prompts token-for-token identical to model.generate(top_p=0.95)
+first 13 tokens match: 'Robert Boulter is an English film, television and theatre ac'
+IDENTICAL: 'In 2006, Boulter starred alongside Whishaw in the play Citiz'
+IDENTICAL: 'In 2000 Boulter had a guest-starring role on the television '
+IDENTICAL: 'He had a recurring role in 2003 on two episodes of The Bill,'
+IDENTICAL: 'In 2006 Boulter starred in the play Citizenship written by M'

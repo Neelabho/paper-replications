@@ -1,0 +1,47 @@
+W1218 10:11:19.059000 11643 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/436 [00:00<?, ?it/s]Loading weights: 100%|██████████| 436/436 [00:00<00:00, 11331.74it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  beam 10/100  126s
+  beam 20/100  207s
+  beam 30/100  275s
+  beam 40/100  342s
+  beam 50/100  411s
+  beam 60/100  474s
+  beam 70/100  549s
+  beam 80/100  615s
+  beam 90/100  683s
+  beam 100/100  759s
+Beam, b=16          759.0s
+Pure sampling        36.0s
+Sampling, t=0.9      36.1s
+Top-k=40             36.9s
+Top-k=640            38.3s
+Top-k=40, t=0.7      39.0s
+Nucleus p=0.95       38.7s
+Human {'perplexity': 19.869, 'self_bleu4': 0.224, 'zipf': np.float64(0.826), 'repetition_pct': np.float64(0.0), 'rep4_rate': 0.008, 'distinct2': 0.779, 'mean_len': 125.85}
+Greedy {'perplexity': 1.58, 'self_bleu4': 0.325, 'zipf': np.float64(1.31), 'repetition_pct': np.float64(68.0), 'rep4_rate': 0.686, 'distinct2': 0.204, 'mean_len': 198.06}
+Beam, b=16 {'perplexity': 1.362, 'self_bleu4': 0.192, 'zipf': np.float64(1.134), 'repetition_pct': np.float64(43.0), 'rep4_rate': 0.521, 'distinct2': 0.263, 'mean_len': 135.78}
+Pure sampling {'perplexity': 29.06, 'self_bleu4': 0.092, 'zipf': np.float64(0.777), 'repetition_pct': np.float64(0.0), 'rep4_rate': 0.012, 'distinct2': 0.872, 'mean_len': 188.44}
+Sampling, t=0.9 {'perplexity': 13.617, 'self_bleu4': 0.132, 'zipf': np.float64(0.805), 'repetition_pct': np.float64(0.0), 'rep4_rate': 0.017, 'distinct2': 0.814, 'mean_len': 193.59}
+Top-k=40 {'perplexity': 8.435, 'self_bleu4': 0.162, 'zipf': np.float64(0.905), 'repetition_pct': np.float64(0.0), 'rep4_rate': 0.031, 'distinct2': 0.752, 'mean_len': 191.3}
+Top-k=640 {'perplexity': 18.28, 'self_bleu4': 0.11, 'zipf': np.float64(0.793), 'repetition_pct': np.float64(0.0), 'rep4_rate': 0.013, 'distinct2': 0.846, 'mean_len': 186.93}
+Top-k=40, t=0.7 {'perplexity': 4.667, 'self_bleu4': 0.238, 'zipf': np.float64(0.985), 'repetition_pct': np.float64(3.0), 'rep4_rate': 0.106, 'distinct2': 0.634, 'mean_len': 193.58}
+Nucleus p=0.95 {'perplexity': 17.995, 'self_bleu4': 0.114, 'zipf': np.float64(0.775), 'repetition_pct': np.float64(0.0), 'rep4_rate': 0.013, 'distinct2': 0.845, 'mean_len': 182.36}
+| Method | Perplexity (paper) | Self-BLEU4 (paper) | Zipf (paper) | Repetition % (paper) | 4-gram repeat rate | Distinct-2 |
+|---|---|---|---|---|---|---|
+| Human | 19.87 (12.38) | 0.22 (0.31) | 0.83 (0.93) | 0 (0.28) | 0.008 | 0.779 |
+| Greedy | 1.58 (1.5) | 0.33 (0.5) | 1.31 (1.0) | 68 (73.66) | 0.686 | 0.204 |
+| Beam, b=16 | 1.36 (1.48) | 0.19 (0.44) | 1.13 (0.94) | 43 (28.94) | 0.521 | 0.263 |
+| Pure sampling | 29.06 (22.73) | 0.09 (0.28) | 0.78 (0.93) | 0 (0.22) | 0.012 | 0.872 |
+| Sampling, t=0.9 | 13.62 (10.25) | 0.13 (0.35) | 0.81 (0.96) | 0 (0.66) | 0.017 | 0.814 |
+| Top-k=40 | 8.43 (6.88) | 0.16 (0.39) | 0.91 (0.96) | 0 (0.78) | 0.031 | 0.752 |
+| Top-k=640 | 18.28 (13.82) | 0.11 (0.32) | 0.79 (0.96) | 0 (0.28) | 0.013 | 0.846 |
+| Top-k=40, t=0.7 | 4.67 (3.48) | 0.24 (0.44) | 0.98 (1.0) | 3 (8.86) | 0.106 | 0.634 |
+| Nucleus p=0.95 | 18.00 (13.13) | 0.11 (0.32) | 0.77 (0.95) | 0 (0.36) | 0.013 | 0.845 |
+4/5 prompts token-for-token identical to model.generate(top_p=0.95)
+first 13 tokens match: 'Robert Boulter is an English film, television and theatre ac'
+IDENTICAL: 'In 2006, Boulter starred alongside Whishaw in the play Citiz'
+IDENTICAL: 'In 2000 Boulter had a guest-starring role on the television '
+IDENTICAL: 'He had a recurring role in 2003 on two episodes of The Bill,'
+IDENTICAL: 'In 2006 Boulter starred in the play Citizenship written by M'
+

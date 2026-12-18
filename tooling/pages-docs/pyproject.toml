@@ -1,0 +1,9 @@
+[project]
+name = "pages-docs"
+version = "0.1.0"
+description = "Builds the two Pages write-ups per replication (python-docx -> Pages)"
+requires-python = ">=3.12"
+dependencies = ["python-docx>=1.1"]
+
+[tool.uv]
+package = false

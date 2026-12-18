@@ -1,0 +1,18 @@
+[project]
+name = "paper4-colpali"
+version = "0.1.0"
+description = "Paper 4 has its own environment: colpali-engine pins its own transformers version"
+requires-python = "==3.12.*"
+dependencies = [
+    "colpali-engine>=0.3.10",
+    "torch>=2.5",
+    "datasets",
+    "rank-bm25",
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "pillow",
+]
+
+[tool.uv]
+package = false

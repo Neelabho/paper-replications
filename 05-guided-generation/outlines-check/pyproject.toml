@@ -1,0 +1,9 @@
+[project]
+name = "paper5-outlines-check"
+version = "0.1.0"
+description = "Isolated env with the reference Outlines index (outlines-core), used only to cross-check my index"
+requires-python = "==3.12.*"
+dependencies = ["outlines-core>=0.2", "transformers", "tokenizers"]
+
+[tool.uv]
+package = false

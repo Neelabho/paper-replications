@@ -20,16 +20,17 @@ def clean(text):
     return text.replace(" ,", ",").replace(" .", ".").replace(" 's", "'s")
 
 
-ds = load_dataset("Salesforce/wikitext", "wikitext-2-raw-v1", split="test")
-prompts = []
-for line in ds["text"]:
-    line = line.strip()
-    if line.startswith("=") or len(line.split()) < 60:   # skip headings and short paragraphs
-        continue
-    prompts.append(" ".join(clean(line).split()[:WORDS_PER_PROMPT]))
-    if len(prompts) == N_PROMPTS:
-        break
+if __name__ == "__main__":
+    ds = load_dataset("Salesforce/wikitext", "wikitext-2-raw-v1", split="test")
+    prompts = []
+    for line in ds["text"]:
+        line = line.strip()
+        if line.startswith("=") or len(line.split()) < 60:   # skip headings and short paragraphs
+            continue
+        prompts.append(" ".join(clean(line).split()[:WORDS_PER_PROMPT]))
+        if len(prompts) == N_PROMPTS:
+            break
 
-OUT.parent.mkdir(exist_ok=True)
-OUT.write_text(json.dumps(prompts, indent=2, ensure_ascii=False))
-print(f"Wrote {len(prompts)} prompts to {OUT}")
+    OUT.parent.mkdir(exist_ok=True)
+    OUT.write_text(json.dumps(prompts, indent=2, ensure_ascii=False))
+    print(f"Wrote {len(prompts)} prompts to {OUT}")

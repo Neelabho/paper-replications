@@ -1,0 +1,1002 @@
+[
+ {
+  "id": 0,
+  "text": "VERTEX HARDWARE LTD\n932 High Road\n\nINVOICE #50651\nInvoice date: 23 September 2023\nDue: 23 Oct 2023\n\nItem | Qty | Unit price\nOffice chairs | 12 | INR 527.13\nLicense fee | 17 | INR 129.65\nPaper reams | 4 | INR 558.44\n\nSubtotal: INR 10,763.37\nTax: INR 1,076.34\nAmount payable: INR 11,839.71",
+  "truth": {
+   "vendor": "Vertex Hardware Ltd",
+   "date": "2023-09-23",
+   "total": 11839.71,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 1,
+  "text": "COPPERLEAF FREIGHT INC\n728 Market St\n\nINVOICE #90202\nInvoice date: 2024-04-28\nDue: 28 May 2024\n\nItem | Qty | Unit price\nCloud storage | 20 | USD 578.18\nLicense fee | 18 | USD 431.92\nToner | 9 | USD 60.74\nToner | 1 | USD 88.48\n\nSubtotal: USD 19,973.30\nTax: USD 3,595.19\nTotal: USD 23,568.49",
+  "truth": {
+   "vendor": "Copperleaf Freight Inc",
+   "date": "2024-04-28",
+   "total": 23568.49,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 2,
+  "text": "PINECREST ENERGY INC\n112 Ring Road\n\nINVOICE #82255\nInvoice date: 06/03/2023\nDue: 05 Apr 2023\n\nItem | Qty | Unit price\nPaper reams | 18 | €405.93\nShipping | 11 | €788.20\n\nSubtotal: €15,976.94\nTax: €2,875.85\nAmount payable: €18,852.79",
+  "truth": {
+   "vendor": "Pinecrest Energy Inc",
+   "date": "2023-03-06",
+   "total": 18852.79,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 3,
+  "text": "HARBOR TEXTILES INC\n488 Market St\n\nINVOICE #21773\nInvoice date: Jul 07 2024\nDue: 06 Aug 2024\n\nItem | Qty | Unit price\nShipping | 20 | EUR 719.15\nCloud storage | 19 | EUR 221.69\nPaper reams | 7 | EUR 740.21\nConsulting hours | 20 | EUR 883.26\n\nSubtotal: EUR 41,441.78\nTax: EUR 4,144.18\nTOTAL DUE: EUR 45,585.96",
+  "truth": {
+   "vendor": "Harbor Textiles Inc",
+   "date": "2024-07-07",
+   "total": 45585.96,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 4,
+  "text": "JUNIPER SUPPLIES LTD\n119 Elm Ave\n\nINVOICE #86949\nInvoice date: Jul 07 2024\nDue: 06 Aug 2024\n\nItem | Qty | Unit price\nToner | 8 | Rs. 765.29\nCatering | 19 | Rs. 251.31\nOffice chairs | 12 | Rs. 78.72\n\nSubtotal: Rs. 11,841.85\nTax: Rs. 2,368.37\nTotal: Rs. 14,210.22",
+  "truth": {
+   "vendor": "Juniper Supplies Ltd",
+   "date": "2024-07-07",
+   "total": 14210.22,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 5,
+  "text": "ORION PRINT WORKS LTD\n617 Market St\n\nINVOICE #13499\nInvoice date: 05 October 2023\nDue: 04 Nov 2023\n\nItem | Qty | Unit price\nPaper reams | 11 | $386.39\nConsulting hours | 4 | $705.89\nLicense fee | 2 | $736.32\n\nSubtotal: $8,546.49\nTax: $1,709.30\nAmount payable: $10,255.79",
+  "truth": {
+   "vendor": "Orion Print Works Ltd",
+   "date": "2023-10-05",
+   "total": 10255.79,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 6,
+  "text": "ORION DESIGN CO PVT LTD\n960 Market St\n\nINVOICE #81334\nInvoice date: 2023-05-03\nDue: 02 Jun 2023\n\nItem | Qty | Unit price\nShipping | 2 | ₹546.93\nLicense fee | 6 | ₹647.71\nOffice chairs | 7 | ₹655.80\n\nSubtotal: ₹9,570.72\nTax: ₹0.00\nAmount payable: ₹9,570.72",
+  "truth": {
+   "vendor": "Orion Design Co Pvt Ltd",
+   "date": "2023-05-03",
+   "total": 9570.72,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 7,
+  "text": "HARBOR FOODS LTD\n859 High Road\n\nINVOICE #98164\nInvoice date: August 15, 2023\nDue: 14 Sep 2023\n\nItem | Qty | Unit price\nCatering | 6 | USD 59.63\nOffice chairs | 2 | USD 538.85\nCatering | 7 | USD 237.82\n\nSubtotal: USD 3,100.22\nTax: USD 558.04\nTOTAL DUE: USD 3,658.26",
+  "truth": {
+   "vendor": "Harbor Foods Ltd",
+   "date": "2023-08-15",
+   "total": 3658.26,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 8,
+  "text": "MAPLE ANALYTICS INC\n469 Market St\n\nINVOICE #54029\nInvoice date: Jun 26 2024\nDue: 26 Jul 2024\n\nItem | Qty | Unit price\nPaper reams | 1 | £427.10\nCatering | 19 | £787.95\nRepairs | 12 | £352.83\nRepairs | 5 | £506.74\n\nSubtotal: £22,165.81\nTax: £0.00\nTOTAL DUE: £22,165.81",
+  "truth": {
+   "vendor": "Maple Analytics Inc",
+   "date": "2024-06-26",
+   "total": 22165.81,
+   "currency": "GBP"
+  }
+ },
+ {
+  "id": 9,
+  "text": "REDWOOD ANALYTICS LLC\n653 Elm Ave\n\nINVOICE #59630\nInvoice date: May 08 2024\nDue: 07 Jun 2024\n\nItem | Qty | Unit price\nPaper reams | 10 | GBP 352.28\nCatering | 3 | GBP 6.36\nLicense fee | 11 | GBP 148.27\n\nSubtotal: GBP 5,172.85\nTax: GBP 258.64\nAmount payable: GBP 5,431.49",
+  "truth": {
+   "vendor": "Redwood Analytics LLC",
+   "date": "2024-05-08",
+   "total": 5431.49,
+   "currency": "GBP"
+  }
+ },
+ {
+  "id": 10,
+  "text": "WILLOW SUPPLIES GMBH\n458 Elm Ave\n\nINVOICE #83584\nInvoice date: 04-Aug-2024\nDue: 03 Sep 2024\n\nItem | Qty | Unit price\nPaper reams | 15 | Rs. 62.18\n\nSubtotal: Rs. 932.70\nTax: Rs. 46.64\nTOTAL DUE: Rs. 979.34",
+  "truth": {
+   "vendor": "Willow Supplies GmbH",
+   "date": "2024-08-04",
+   "total": 979.34,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 11,
+  "text": "BLUEBIRD LABS INC\n843 Market St\n\nINVOICE #34963\nInvoice date: 16 November 2023\nDue: 16 Dec 2023\n\nItem | Qty | Unit price\nLicense fee | 18 | ₹899.48\nShipping | 5 | ₹888.21\nCatering | 14 | ₹287.98\nLicense fee | 1 | ₹647.01\n\nSubtotal: ₹25,310.42\nTax: ₹0.00\nAmount payable: ₹25,310.42",
+  "truth": {
+   "vendor": "Bluebird Labs Inc",
+   "date": "2023-11-16",
+   "total": 25310.42,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 12,
+  "text": "ORION FOODS INC\n872 Market St\n\nINVOICE #15544\nInvoice date: 06 July 2023\nDue: 05 Aug 2023\n\nItem | Qty | Unit price\nShipping | 1 | USD 250.87\nOffice chairs | 4 | USD 775.92\nPaper reams | 17 | USD 736.46\nCloud storage | 4 | USD 785.32\n\nSubtotal: USD 19,015.65\nTax: USD 1,901.57\nTOTAL DUE: USD 20,917.22",
+  "truth": {
+   "vendor": "Orion Foods Inc",
+   "date": "2023-07-06",
+   "total": 20917.22,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 13,
+  "text": "REDWOOD TEXTILES INC\n736 Market St\n\nINVOICE #54335\nInvoice date: 11-Jan-2024\nDue: 10 Feb 2024\n\nItem | Qty | Unit price\nCatering | 12 | USD 784.91\nPaper reams | 7 | USD 341.14\nRepairs | 1 | USD 128.92\nRepairs | 11 | USD 307.07\n\nSubtotal: USD 15,313.59\nTax: USD 1,531.36\nTOTAL DUE: USD 16,844.95",
+  "truth": {
+   "vendor": "Redwood Textiles Inc",
+   "date": "2024-01-11",
+   "total": 16844.95,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 14,
+  "text": "BLUEBIRD FOODS LLC\n307 Elm Ave\n\nINVOICE #24241\nInvoice date: 03 June 2023\nDue: 03 Jul 2023\n\nItem | Qty | Unit price\nToner | 5 | GBP 267.60\nOffice chairs | 8 | GBP 840.71\nRepairs | 6 | GBP 772.05\nShipping | 10 | GBP 365.84\n\nSubtotal: GBP 16,354.38\nTax: GBP 1,635.44\nAmount payable: GBP 17,989.82",
+  "truth": {
+   "vendor": "Bluebird Foods LLC",
+   "date": "2023-06-03",
+   "total": 17989.82,
+   "currency": "GBP"
+  }
+ },
+ {
+  "id": 15,
+  "text": "GRANITE LABS INC\n753 High Road\n\nINVOICE #31830\nInvoice date: Dec 18 2023\nDue: 17 Jan 2024\n\nItem | Qty | Unit price\nOffice chairs | 14 | USD 38.85\n\nSubtotal: USD 543.90\nTax: USD 54.39\nAmount payable: USD 598.29",
+  "truth": {
+   "vendor": "Granite Labs Inc",
+   "date": "2023-12-18",
+   "total": 598.29,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 16,
+  "text": "VERTEX FREIGHT LTD\n943 Elm Ave\n\nINVOICE #86662\nInvoice date: Mar 09 2023\nDue: 08 Apr 2023\n\nItem | Qty | Unit price\nConsulting hours | 13 | $12.03\nCatering | 18 | $469.51\n\nSubtotal: $8,607.57\nTax: $1,549.36\nAmount payable: $10,156.93",
+  "truth": {
+   "vendor": "Vertex Freight Ltd",
+   "date": "2023-03-09",
+   "total": 10156.93,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 17,
+  "text": "ORION HARDWARE LTD\n771 High Road\n\nINVOICE #25585\nInvoice date: 2024-01-13\nDue: 12 Feb 2024\n\nItem | Qty | Unit price\nCatering | 7 | EUR 325.88\nShipping | 1 | EUR 813.19\n\nSubtotal: EUR 3,094.35\nTax: EUR 556.98\nTotal: EUR 3,651.33",
+  "truth": {
+   "vendor": "Orion Hardware Ltd",
+   "date": "2024-01-13",
+   "total": 3651.33,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 18,
+  "text": "REDWOOD PRINT WORKS\n847 High Road\n\nINVOICE #23729\nInvoice date: 13-Feb-2023\nDue: 15 Mar 2023\n\nItem | Qty | Unit price\nLicense fee | 15 | €343.34\n\nSubtotal: €5,150.10\nTax: €1,030.02\nTotal: €6,180.12",
+  "truth": {
+   "vendor": "Redwood Print Works",
+   "date": "2023-02-13",
+   "total": 6180.12,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 19,
+  "text": "JUNIPER DESIGN CO GMBH\n896 Ring Road\n\nINVOICE #88982\nInvoice date: October 15, 2024\nDue: 14 Nov 2024\n\nItem | Qty | Unit price\nCloud storage | 16 | Rs. 898.37\nLicense fee | 18 | Rs. 550.74\nLicense fee | 1 | Rs. 309.50\nCloud storage | 11 | Rs. 36.74\n\nSubtotal: Rs. 25,000.88\nTax: Rs. 1,250.04\nTotal: Rs. 26,250.92",
+  "truth": {
+   "vendor": "Juniper Design Co GmbH",
+   "date": "2024-10-15",
+   "total": 26250.92,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 20,
+  "text": "SILVERLINE ENERGY\n16 Elm Ave\n\nINVOICE #53331\nInvoice date: April 26, 2024\nDue: 26 May 2024\n\nItem | Qty | Unit price\nShipping | 8 | $121.79\n\nSubtotal: $974.32\nTax: $97.43\nTOTAL DUE: $1,071.75",
+  "truth": {
+   "vendor": "Silverline Energy",
+   "date": "2024-04-26",
+   "total": 1071.75,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 21,
+  "text": "ZEPHYR CONSULTING PVT LTD\n428 Elm Ave\n\nINVOICE #60930\nInvoice date: 27-Jan-2024\nDue: 26 Feb 2024\n\nItem | Qty | Unit price\nCatering | 7 | $264.25\n\nSubtotal: $1,849.75\nTax: $369.95\nAmount payable: $2,219.70",
+  "truth": {
+   "vendor": "Zephyr Consulting Pvt Ltd",
+   "date": "2024-01-27",
+   "total": 2219.7,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 22,
+  "text": "PINECREST SUPPLIES\n245 Ring Road\n\nINVOICE #53781\nInvoice date: 01 January 2023\nDue: 31 Jan 2023\n\nItem | Qty | Unit price\nCloud storage | 3 | EUR 446.69\nRepairs | 10 | EUR 696.37\nCatering | 13 | EUR 60.72\n\nSubtotal: EUR 9,093.13\nTax: EUR 454.66\nTOTAL DUE: EUR 9,547.79",
+  "truth": {
+   "vendor": "Pinecrest Supplies",
+   "date": "2023-01-01",
+   "total": 9547.79,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 23,
+  "text": "GRANITE HARDWARE LLC\n633 High Road\n\nINVOICE #92570\nInvoice date: 18/05/2024\nDue: 17 Jun 2024\n\nItem | Qty | Unit price\nCatering | 2 | $552.53\nCatering | 15 | $47.09\nOffice chairs | 5 | $23.10\n\nSubtotal: $1,926.91\nTax: $385.38\nTOTAL DUE: $2,312.29",
+  "truth": {
+   "vendor": "Granite Hardware LLC",
+   "date": "2024-05-18",
+   "total": 2312.29,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 24,
+  "text": "TIDEWATER PRINT WORKS GMBH\n40 Elm Ave\n\nINVOICE #68271\nInvoice date: 17/05/2024\nDue: 16 Jun 2024\n\nItem | Qty | Unit price\nCloud storage | 4 | $872.69\nRepairs | 5 | $862.83\nCatering | 10 | $825.61\nShipping | 17 | $775.09\n\nSubtotal: $29,237.54\nTax: $1,461.88\nTOTAL DUE: $30,699.42",
+  "truth": {
+   "vendor": "Tidewater Print Works GmbH",
+   "date": "2024-05-17",
+   "total": 30699.42,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 25,
+  "text": "ZEPHYR CONSULTING\n433 Market St\n\nINVOICE #23731\nInvoice date: 2023-03-19\nDue: 18 Apr 2023\n\nItem | Qty | Unit price\nRepairs | 1 | $850.58\nLicense fee | 8 | $88.66\nToner | 17 | $381.00\nRepairs | 4 | $135.39\n\nSubtotal: $8,578.42\nTax: $1,715.68\nTOTAL DUE: $10,294.10",
+  "truth": {
+   "vendor": "Zephyr Consulting",
+   "date": "2023-03-19",
+   "total": 10294.1,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 26,
+  "text": "HARBOR HARDWARE LLC\n851 High Road\n\nINVOICE #57946\nInvoice date: 01 February 2023\nDue: 03 Mar 2023\n\nItem | Qty | Unit price\nConsulting hours | 16 | INR 827.76\nCloud storage | 9 | INR 75.29\nShipping | 4 | INR 326.53\nConsulting hours | 12 | INR 316.35\n\nSubtotal: INR 19,024.09\nTax: INR 0.00\nAmount payable: INR 19,024.09",
+  "truth": {
+   "vendor": "Harbor Hardware LLC",
+   "date": "2023-02-01",
+   "total": 19024.09,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 27,
+  "text": "JUNIPER PRINT WORKS LTD\n134 Market St\n\nINVOICE #37278\nInvoice date: 29/07/2023\nDue: 28 Aug 2023\n\nItem | Qty | Unit price\nCloud storage | 1 | $839.85\nLicense fee | 5 | $172.36\nShipping | 16 | $313.28\n\nSubtotal: $6,714.13\nTax: $671.41\nTotal: $7,385.54",
+  "truth": {
+   "vendor": "Juniper Print Works Ltd",
+   "date": "2023-07-29",
+   "total": 7385.54,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 28,
+  "text": "GRANITE FOODS INC\n386 High Road\n\nINVOICE #26414\nInvoice date: July 20, 2024\nDue: 19 Aug 2024\n\nItem | Qty | Unit price\nShipping | 18 | £524.86\n\nSubtotal: £9,447.48\nTax: £472.37\nTotal: £9,919.85",
+  "truth": {
+   "vendor": "Granite Foods Inc",
+   "date": "2024-07-20",
+   "total": 9919.85,
+   "currency": "GBP"
+  }
+ },
+ {
+  "id": 29,
+  "text": "PINECREST PRINT WORKS LLC\n720 Market St\n\nINVOICE #27304\nInvoice date: 2023-10-26\nDue: 25 Nov 2023\n\nItem | Qty | Unit price\nPaper reams | 20 | GBP 23.39\n\nSubtotal: GBP 467.80\nTax: GBP 0.00\nTotal: GBP 467.80",
+  "truth": {
+   "vendor": "Pinecrest Print Works LLC",
+   "date": "2023-10-26",
+   "total": 467.8,
+   "currency": "GBP"
+  }
+ },
+ {
+  "id": 30,
+  "text": "WILLOW ENERGY LLC\n452 High Road\n\nINVOICE #58705\nInvoice date: 28/08/2024\nDue: 27 Sep 2024\n\nItem | Qty | Unit price\nShipping | 8 | INR 403.11\nCloud storage | 17 | INR 56.78\nCatering | 1 | INR 378.42\n\nSubtotal: INR 4,568.56\nTax: INR 456.86\nTotal: INR 5,025.42",
+  "truth": {
+   "vendor": "Willow Energy LLC",
+   "date": "2024-08-28",
+   "total": 5025.42,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 31,
+  "text": "COPPERLEAF ANALYTICS LTD\n495 High Road\n\nINVOICE #48630\nInvoice date: 11 October 2023\nDue: 10 Nov 2023\n\nItem | Qty | Unit price\nCatering | 6 | $692.04\nCatering | 6 | $226.92\nOffice chairs | 11 | $843.71\nPaper reams | 12 | $418.88\n\nSubtotal: $19,821.13\nTax: $0.00\nAmount payable: $19,821.13",
+  "truth": {
+   "vendor": "Copperleaf Analytics Ltd",
+   "date": "2023-10-11",
+   "total": 19821.13,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 32,
+  "text": "ZEPHYR DESIGN CO GMBH\n724 Elm Ave\n\nINVOICE #22131\nInvoice date: Jan 08 2023\nDue: 07 Feb 2023\n\nItem | Qty | Unit price\nRepairs | 18 | EUR 550.20\n\nSubtotal: EUR 9,903.60\nTax: EUR 1,782.65\nTotal: EUR 11,686.25",
+  "truth": {
+   "vendor": "Zephyr Design Co GmbH",
+   "date": "2023-01-08",
+   "total": 11686.25,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 33,
+  "text": "PINECREST TEXTILES GMBH\n291 High Road\n\nINVOICE #88041\nInvoice date: 14 October 2023\nDue: 13 Nov 2023\n\nItem | Qty | Unit price\nConsulting hours | 1 | $234.64\nToner | 19 | $640.42\nOffice chairs | 4 | $673.16\n\nSubtotal: $15,095.26\nTax: $1,509.53\nTOTAL DUE: $16,604.79",
+  "truth": {
+   "vendor": "Pinecrest Textiles GmbH",
+   "date": "2023-10-14",
+   "total": 16604.79,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 34,
+  "text": "COPPERLEAF FOODS INC\n536 High Road\n\nINVOICE #79648\nInvoice date: 30 June 2024\nDue: 30 Jul 2024\n\nItem | Qty | Unit price\nPaper reams | 3 | £376.27\nRepairs | 10 | £470.25\n\nSubtotal: £5,831.31\nTax: £1,166.26\nTotal: £6,997.57",
+  "truth": {
+   "vendor": "Copperleaf Foods Inc",
+   "date": "2024-06-30",
+   "total": 6997.57,
+   "currency": "GBP"
+  }
+ },
+ {
+  "id": 35,
+  "text": "VERTEX ENERGY INC\n574 Ring Road\n\nINVOICE #56407\nInvoice date: Oct 27 2023\nDue: 26 Nov 2023\n\nItem | Qty | Unit price\nPaper reams | 4 | INR 628.84\nCatering | 13 | INR 534.00\n\nSubtotal: INR 9,457.36\nTax: INR 472.87\nTotal: INR 9,930.23",
+  "truth": {
+   "vendor": "Vertex Energy Inc",
+   "date": "2023-10-27",
+   "total": 9930.23,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 36,
+  "text": "WILLOW PRINT WORKS GMBH\n54 High Road\n\nINVOICE #13348\nInvoice date: 15/05/2024\nDue: 14 Jun 2024\n\nItem | Qty | Unit price\nOffice chairs | 10 | GBP 132.82\n\nSubtotal: GBP 1,328.20\nTax: GBP 239.08\nTotal: GBP 1,567.28",
+  "truth": {
+   "vendor": "Willow Print Works GmbH",
+   "date": "2024-05-15",
+   "total": 1567.28,
+   "currency": "GBP"
+  }
+ },
+ {
+  "id": 37,
+  "text": "VERTEX SUPPLIES PVT LTD\n277 Ring Road\n\nINVOICE #39712\nInvoice date: March 10, 2023\nDue: 09 Apr 2023\n\nItem | Qty | Unit price\nCloud storage | 2 | USD 108.96\n\nSubtotal: USD 217.92\nTax: USD 0.00\nAmount payable: USD 217.92",
+  "truth": {
+   "vendor": "Vertex Supplies Pvt Ltd",
+   "date": "2023-03-10",
+   "total": 217.92,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 38,
+  "text": "SILVERLINE PRINT WORKS LTD\n933 High Road\n\nINVOICE #68212\nInvoice date: 20/03/2024\nDue: 19 Apr 2024\n\nItem | Qty | Unit price\nCatering | 6 | Rs. 300.97\nCatering | 5 | Rs. 405.33\nPaper reams | 17 | Rs. 287.88\n\nSubtotal: Rs. 8,726.43\nTax: Rs. 436.32\nTotal: Rs. 9,162.75",
+  "truth": {
+   "vendor": "Silverline Print Works Ltd",
+   "date": "2024-03-20",
+   "total": 9162.75,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 39,
+  "text": "WILLOW LABS GMBH\n239 Ring Road\n\nINVOICE #90282\nInvoice date: 14 August 2023\nDue: 13 Sep 2023\n\nItem | Qty | Unit price\nConsulting hours | 13 | EUR 34.78\nShipping | 6 | EUR 330.43\n\nSubtotal: EUR 2,434.72\nTax: EUR 121.74\nAmount payable: EUR 2,556.46",
+  "truth": {
+   "vendor": "Willow Labs GmbH",
+   "date": "2023-08-14",
+   "total": 2556.46,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 40,
+  "text": "SILVERLINE CONSULTING GMBH\n66 Elm Ave\n\nINVOICE #99195\nInvoice date: April 14, 2024\nDue: 14 May 2024\n\nItem | Qty | Unit price\nOffice chairs | 9 | USD 635.18\nLicense fee | 11 | USD 242.96\nConsulting hours | 2 | USD 150.76\nConsulting hours | 10 | USD 590.89\n\nSubtotal: USD 14,599.60\nTax: USD 729.98\nAmount payable: USD 15,329.58",
+  "truth": {
+   "vendor": "Silverline Consulting GmbH",
+   "date": "2024-04-14",
+   "total": 15329.58,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 41,
+  "text": "VERTEX TEXTILES LLC\n915 Ring Road\n\nINVOICE #43488\nInvoice date: 09 April 2024\nDue: 09 May 2024\n\nItem | Qty | Unit price\nShipping | 11 | EUR 294.02\n\nSubtotal: EUR 3,234.22\nTax: EUR 582.16\nAmount payable: EUR 3,816.38",
+  "truth": {
+   "vendor": "Vertex Textiles LLC",
+   "date": "2024-04-09",
+   "total": 3816.38,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 42,
+  "text": "BLUEBIRD PRINT WORKS INC\n261 Elm Ave\n\nINVOICE #55080\nInvoice date: Mar 24 2023\nDue: 23 Apr 2023\n\nItem | Qty | Unit price\nLicense fee | 9 | EUR 607.04\nRepairs | 10 | EUR 467.63\n\nSubtotal: EUR 10,139.66\nTax: EUR 1,825.14\nTOTAL DUE: EUR 11,964.80",
+  "truth": {
+   "vendor": "Bluebird Print Works Inc",
+   "date": "2023-03-24",
+   "total": 11964.8,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 43,
+  "text": "BLUEBIRD FOODS PVT LTD\n452 Market St\n\nINVOICE #65959\nInvoice date: 16-Mar-2023\nDue: 15 Apr 2023\n\nItem | Qty | Unit price\nOffice chairs | 2 | USD 825.85\nCatering | 16 | USD 417.16\nShipping | 3 | USD 77.92\nShipping | 5 | USD 375.54\n\nSubtotal: USD 10,437.72\nTax: USD 521.89\nTotal: USD 10,959.61",
+  "truth": {
+   "vendor": "Bluebird Foods Pvt Ltd",
+   "date": "2023-03-16",
+   "total": 10959.61,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 44,
+  "text": "BLUEBIRD ANALYTICS LLC\n527 Elm Ave\n\nINVOICE #80276\nInvoice date: May 16 2024\nDue: 15 Jun 2024\n\nItem | Qty | Unit price\nCloud storage | 11 | €895.23\nShipping | 18 | €810.16\nToner | 7 | €641.41\n\nSubtotal: €28,920.28\nTax: €5,205.65\nTotal: €34,125.93",
+  "truth": {
+   "vendor": "Bluebird Analytics LLC",
+   "date": "2024-05-16",
+   "total": 34125.93,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 45,
+  "text": "REDWOOD PRINT WORKS LTD\n368 High Road\n\nINVOICE #98458\nInvoice date: May 02 2023\nDue: 01 Jun 2023\n\nItem | Qty | Unit price\nLicense fee | 7 | $259.68\nConsulting hours | 18 | $466.18\nConsulting hours | 4 | $349.30\nRepairs | 4 | $874.18\n\nSubtotal: $15,102.92\nTax: $3,020.58\nAmount payable: $18,123.50",
+  "truth": {
+   "vendor": "Redwood Print Works Ltd",
+   "date": "2023-05-02",
+   "total": 18123.5,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 46,
+  "text": "SILVERLINE PRINT WORKS\n600 Market St\n\nINVOICE #27016\nInvoice date: 2023-09-03\nDue: 03 Oct 2023\n\nItem | Qty | Unit price\nLicense fee | 12 | USD 567.52\nRepairs | 19 | USD 158.39\nConsulting hours | 18 | USD 456.84\n\nSubtotal: USD 18,042.77\nTax: USD 1,804.28\nTOTAL DUE: USD 19,847.05",
+  "truth": {
+   "vendor": "Silverline Print Works",
+   "date": "2023-09-03",
+   "total": 19847.05,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 47,
+  "text": "MAPLE TEXTILES LTD\n645 Elm Ave\n\nINVOICE #24157\nInvoice date: 19-May-2023\nDue: 18 Jun 2023\n\nItem | Qty | Unit price\nLicense fee | 5 | EUR 735.48\nCatering | 12 | EUR 549.61\n\nSubtotal: EUR 10,272.72\nTax: EUR 513.64\nTOTAL DUE: EUR 10,786.36",
+  "truth": {
+   "vendor": "Maple Textiles Ltd",
+   "date": "2023-05-19",
+   "total": 10786.36,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 48,
+  "text": "TIDEWATER LABS GMBH\n721 High Road\n\nINVOICE #51473\nInvoice date: 13/11/2023\nDue: 13 Dec 2023\n\nItem | Qty | Unit price\nOffice chairs | 16 | $493.70\nShipping | 9 | $128.01\n\nSubtotal: $9,051.29\nTax: $1,629.23\nTotal: $10,680.52",
+  "truth": {
+   "vendor": "Tidewater Labs GmbH",
+   "date": "2023-11-13",
+   "total": 10680.52,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 49,
+  "text": "BLUEBIRD PRINT WORKS LTD\n26 High Road\n\nINVOICE #15893\nInvoice date: 19 November 2023\nDue: 19 Dec 2023\n\nItem | Qty | Unit price\nLicense fee | 9 | EUR 313.03\nPaper reams | 10 | EUR 20.19\nToner | 2 | EUR 660.42\nPaper reams | 12 | EUR 24.68\n\nSubtotal: EUR 4,636.17\nTax: EUR 0.00\nTOTAL DUE: EUR 4,636.17",
+  "truth": {
+   "vendor": "Bluebird Print Works Ltd",
+   "date": "2023-11-19",
+   "total": 4636.17,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 50,
+  "text": "SUMMIT LOGISTICS LTD\n392 Market St\n\nINVOICE #63645\nInvoice date: 20/12/2023\nDue: 19 Jan 2024\n\nItem | Qty | Unit price\nOffice chairs | 14 | ₹132.14\nRepairs | 6 | ₹585.92\n\nSubtotal: ₹5,365.48\nTax: ₹965.79\nAmount payable: ₹6,331.27",
+  "truth": {
+   "vendor": "Summit Logistics Ltd",
+   "date": "2023-12-20",
+   "total": 6331.27,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 51,
+  "text": "ZEPHYR SUPPLIES PVT LTD\n861 High Road\n\nINVOICE #42347\nInvoice date: 06 May 2023\nDue: 05 Jun 2023\n\nItem | Qty | Unit price\nConsulting hours | 17 | INR 128.71\nToner | 5 | INR 76.28\n\nSubtotal: INR 2,569.47\nTax: INR 128.47\nTOTAL DUE: INR 2,697.94",
+  "truth": {
+   "vendor": "Zephyr Supplies Pvt Ltd",
+   "date": "2023-05-06",
+   "total": 2697.94,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 52,
+  "text": "MAPLE ENERGY LTD\n509 Market St\n\nINVOICE #56971\nInvoice date: 13/03/2024\nDue: 12 Apr 2024\n\nItem | Qty | Unit price\nConsulting hours | 9 | USD 309.52\nCatering | 1 | USD 565.06\n\nSubtotal: USD 3,350.74\nTax: USD 0.00\nAmount payable: USD 3,350.74",
+  "truth": {
+   "vendor": "Maple Energy Ltd",
+   "date": "2024-03-13",
+   "total": 3350.74,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 53,
+  "text": "JUNIPER LABS LLC\n957 Market St\n\nINVOICE #69758\nInvoice date: 2024-06-03\nDue: 03 Jul 2024\n\nItem | Qty | Unit price\nCloud storage | 9 | £723.97\nCatering | 1 | £283.13\nRepairs | 18 | £424.68\nConsulting hours | 18 | £515.60\n\nSubtotal: £23,723.90\nTax: £2,372.39\nAmount payable: £26,096.29",
+  "truth": {
+   "vendor": "Juniper Labs LLC",
+   "date": "2024-06-03",
+   "total": 26096.29,
+   "currency": "GBP"
+  }
+ },
+ {
+  "id": 54,
+  "text": "HARBOR HARDWARE INC\n214 Market St\n\nINVOICE #84191\nInvoice date: 22/05/2024\nDue: 21 Jun 2024\n\nItem | Qty | Unit price\nConsulting hours | 9 | $614.25\nRepairs | 7 | $687.52\nToner | 11 | $350.53\n\nSubtotal: $14,196.72\nTax: $1,419.67\nTOTAL DUE: $15,616.39",
+  "truth": {
+   "vendor": "Harbor Hardware Inc",
+   "date": "2024-05-22",
+   "total": 15616.39,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 55,
+  "text": "TIDEWATER ANALYTICS LLC\n616 Elm Ave\n\nINVOICE #32286\nInvoice date: 05 December 2023\nDue: 04 Jan 2024\n\nItem | Qty | Unit price\nCloud storage | 12 | $265.62\nRepairs | 11 | $447.90\n\nSubtotal: $8,114.34\nTax: $1,460.58\nTOTAL DUE: $9,574.92",
+  "truth": {
+   "vendor": "Tidewater Analytics LLC",
+   "date": "2023-12-05",
+   "total": 9574.92,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 56,
+  "text": "BLUEBIRD LABS LLC\n594 Market St\n\nINVOICE #76050\nInvoice date: Dec 16 2023\nDue: 15 Jan 2024\n\nItem | Qty | Unit price\nLicense fee | 3 | USD 496.25\nCatering | 9 | USD 855.06\nPaper reams | 17 | USD 157.02\n\nSubtotal: USD 11,853.63\nTax: USD 592.68\nAmount payable: USD 12,446.31",
+  "truth": {
+   "vendor": "Bluebird Labs LLC",
+   "date": "2023-12-16",
+   "total": 12446.31,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 57,
+  "text": "VERTEX HARDWARE INC\n394 Ring Road\n\nINVOICE #70834\nInvoice date: 15 November 2023\nDue: 15 Dec 2023\n\nItem | Qty | Unit price\nRepairs | 9 | £486.39\nToner | 11 | £891.13\nLicense fee | 14 | £713.40\nConsulting hours | 17 | £144.02\n\nSubtotal: £26,615.88\nTax: £5,323.18\nAmount payable: £31,939.06",
+  "truth": {
+   "vendor": "Vertex Hardware Inc",
+   "date": "2023-11-15",
+   "total": 31939.06,
+   "currency": "GBP"
+  }
+ },
+ {
+  "id": 58,
+  "text": "WILLOW FREIGHT PVT LTD\n586 High Road\n\nINVOICE #45975\nInvoice date: August 22, 2023\nDue: 21 Sep 2023\n\nItem | Qty | Unit price\nLicense fee | 12 | USD 566.89\nOffice chairs | 1 | USD 659.17\n\nSubtotal: USD 7,461.85\nTax: USD 373.09\nTotal: USD 7,834.94",
+  "truth": {
+   "vendor": "Willow Freight Pvt Ltd",
+   "date": "2023-08-22",
+   "total": 7834.94,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 59,
+  "text": "COPPERLEAF DESIGN CO GMBH\n951 Elm Ave\n\nINVOICE #93197\nInvoice date: 2023-08-31\nDue: 30 Sep 2023\n\nItem | Qty | Unit price\nLicense fee | 6 | Rs. 399.24\n\nSubtotal: Rs. 2,395.44\nTax: Rs. 0.00\nTotal: Rs. 2,395.44",
+  "truth": {
+   "vendor": "Copperleaf Design Co GmbH",
+   "date": "2023-08-31",
+   "total": 2395.44,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 60,
+  "text": "REDWOOD HARDWARE INC\n714 Market St\n\nINVOICE #86374\nInvoice date: 2024-09-16\nDue: 16 Oct 2024\n\nItem | Qty | Unit price\nConsulting hours | 16 | £14.82\nRepairs | 7 | £687.31\nCatering | 14 | £699.02\n\nSubtotal: £14,834.57\nTax: £2,670.22\nTotal: £17,504.79",
+  "truth": {
+   "vendor": "Redwood Hardware Inc",
+   "date": "2024-09-16",
+   "total": 17504.79,
+   "currency": "GBP"
+  }
+ },
+ {
+  "id": 61,
+  "text": "JUNIPER DESIGN CO\n951 Market St\n\nINVOICE #51261\nInvoice date: 2023-10-13\nDue: 12 Nov 2023\n\nItem | Qty | Unit price\nOffice chairs | 17 | £126.13\nShipping | 19 | £779.13\nCloud storage | 1 | £67.09\nShipping | 18 | £426.64\n\nSubtotal: £24,694.29\nTax: £2,469.43\nTOTAL DUE: £27,163.72",
+  "truth": {
+   "vendor": "Juniper Design Co",
+   "date": "2023-10-13",
+   "total": 27163.72,
+   "currency": "GBP"
+  }
+ },
+ {
+  "id": 62,
+  "text": "REDWOOD HARDWARE\n708 Elm Ave\n\nINVOICE #33621\nInvoice date: 26/05/2023\nDue: 25 Jun 2023\n\nItem | Qty | Unit price\nToner | 2 | EUR 150.81\nPaper reams | 16 | EUR 636.26\nConsulting hours | 17 | EUR 43.91\n\nSubtotal: EUR 11,228.25\nTax: EUR 2,245.65\nAmount payable: EUR 13,473.90",
+  "truth": {
+   "vendor": "Redwood Hardware",
+   "date": "2023-05-26",
+   "total": 13473.9,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 63,
+  "text": "COPPERLEAF LOGISTICS PVT LTD\n648 High Road\n\nINVOICE #94089\nInvoice date: 28-Jun-2023\nDue: 28 Jul 2023\n\nItem | Qty | Unit price\nCloud storage | 9 | £705.18\nToner | 15 | £898.70\nPaper reams | 15 | £499.69\n\nSubtotal: £27,322.47\nTax: £0.00\nTOTAL DUE: £27,322.47",
+  "truth": {
+   "vendor": "Copperleaf Logistics Pvt Ltd",
+   "date": "2023-06-28",
+   "total": 27322.47,
+   "currency": "GBP"
+  }
+ },
+ {
+  "id": 64,
+  "text": "SUMMIT LOGISTICS LLC\n59 Market St\n\nINVOICE #77852\nInvoice date: 25/10/2024\nDue: 24 Nov 2024\n\nItem | Qty | Unit price\nOffice chairs | 17 | Rs. 147.65\nCloud storage | 5 | Rs. 431.45\n\nSubtotal: Rs. 4,667.30\nTax: Rs. 933.46\nTOTAL DUE: Rs. 5,600.76",
+  "truth": {
+   "vendor": "Summit Logistics LLC",
+   "date": "2024-10-25",
+   "total": 5600.76,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 65,
+  "text": "COPPERLEAF LOGISTICS GMBH\n346 High Road\n\nINVOICE #15785\nInvoice date: 2024-09-14\nDue: 14 Oct 2024\n\nItem | Qty | Unit price\nCatering | 17 | GBP 329.04\nShipping | 5 | GBP 288.62\nConsulting hours | 6 | GBP 661.71\n\nSubtotal: GBP 11,007.04\nTax: GBP 0.00\nAmount payable: GBP 11,007.04",
+  "truth": {
+   "vendor": "Copperleaf Logistics GmbH",
+   "date": "2024-09-14",
+   "total": 11007.04,
+   "currency": "GBP"
+  }
+ },
+ {
+  "id": 66,
+  "text": "BLUEBIRD ENERGY INC\n423 High Road\n\nINVOICE #14022\nInvoice date: 2024-02-03\nDue: 04 Mar 2024\n\nItem | Qty | Unit price\nShipping | 14 | $53.34\nCloud storage | 20 | $812.15\nRepairs | 10 | $508.65\n\nSubtotal: $22,076.26\nTax: $3,973.73\nTotal: $26,049.99",
+  "truth": {
+   "vendor": "Bluebird Energy Inc",
+   "date": "2024-02-03",
+   "total": 26049.99,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 67,
+  "text": "ORION HARDWARE LTD\n708 Market St\n\nINVOICE #52310\nInvoice date: 2024-01-02\nDue: 01 Feb 2024\n\nItem | Qty | Unit price\nCloud storage | 1 | $163.49\n\nSubtotal: $163.49\nTax: $32.70\nAmount payable: $196.19",
+  "truth": {
+   "vendor": "Orion Hardware Ltd",
+   "date": "2024-01-02",
+   "total": 196.19,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 68,
+  "text": "GRANITE LABS LTD\n342 Ring Road\n\nINVOICE #22908\nInvoice date: 2023-02-22\nDue: 24 Mar 2023\n\nItem | Qty | Unit price\nToner | 4 | INR 753.76\n\nSubtotal: INR 3,015.04\nTax: INR 0.00\nTOTAL DUE: INR 3,015.04",
+  "truth": {
+   "vendor": "Granite Labs Ltd",
+   "date": "2023-02-22",
+   "total": 3015.04,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 69,
+  "text": "JUNIPER TEXTILES\n46 High Road\n\nINVOICE #41495\nInvoice date: Oct 21 2023\nDue: 20 Nov 2023\n\nItem | Qty | Unit price\nCloud storage | 6 | $850.25\nPaper reams | 6 | $161.28\nPaper reams | 8 | $849.12\nCloud storage | 1 | $437.21\n\nSubtotal: $13,299.35\nTax: $2,393.88\nTotal: $15,693.23",
+  "truth": {
+   "vendor": "Juniper Textiles",
+   "date": "2023-10-21",
+   "total": 15693.23,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 70,
+  "text": "SUMMIT ANALYTICS LLC\n153 Market St\n\nINVOICE #13298\nInvoice date: 27/12/2023\nDue: 26 Jan 2024\n\nItem | Qty | Unit price\nOffice chairs | 12 | €789.48\nPaper reams | 13 | €510.60\nConsulting hours | 6 | €837.62\nConsulting hours | 13 | €648.03\n\nSubtotal: €29,561.67\nTax: €1,478.08\nAmount payable: €31,039.75",
+  "truth": {
+   "vendor": "Summit Analytics LLC",
+   "date": "2023-12-27",
+   "total": 31039.75,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 71,
+  "text": "NORTHWIND SUPPLIES LTD\n675 Ring Road\n\nINVOICE #22655\nInvoice date: 2023-04-25\nDue: 25 May 2023\n\nItem | Qty | Unit price\nConsulting hours | 14 | €395.46\nCloud storage | 8 | €830.67\nCloud storage | 17 | €198.91\nCatering | 3 | €121.17\n\nSubtotal: €15,926.78\nTax: €3,185.36\nTotal: €19,112.14",
+  "truth": {
+   "vendor": "Northwind Supplies Ltd",
+   "date": "2023-04-25",
+   "total": 19112.14,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 72,
+  "text": "PINECREST LABS GMBH\n330 Elm Ave\n\nINVOICE #92064\nInvoice date: 19 August 2023\nDue: 18 Sep 2023\n\nItem | Qty | Unit price\nCatering | 19 | ₹66.77\nRepairs | 9 | ₹797.11\nCloud storage | 18 | ₹24.45\nOffice chairs | 8 | ₹252.27\n\nSubtotal: ₹10,900.88\nTax: ₹2,180.18\nAmount payable: ₹13,081.06",
+  "truth": {
+   "vendor": "Pinecrest Labs GmbH",
+   "date": "2023-08-19",
+   "total": 13081.06,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 73,
+  "text": "BLUEBIRD ANALYTICS\n354 High Road\n\nINVOICE #92392\nInvoice date: 06/02/2024\nDue: 07 Mar 2024\n\nItem | Qty | Unit price\nCatering | 4 | USD 643.31\nOffice chairs | 6 | USD 156.80\nOffice chairs | 14 | USD 147.31\nRepairs | 17 | USD 105.70\n\nSubtotal: USD 7,373.28\nTax: USD 737.33\nTotal: USD 8,110.61",
+  "truth": {
+   "vendor": "Bluebird Analytics",
+   "date": "2024-02-06",
+   "total": 8110.61,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 74,
+  "text": "BLUEBIRD PRINT WORKS INC\n441 Elm Ave\n\nINVOICE #70754\nInvoice date: 01 July 2023\nDue: 31 Jul 2023\n\nItem | Qty | Unit price\nConsulting hours | 10 | GBP 498.53\nConsulting hours | 14 | GBP 245.82\nLicense fee | 12 | GBP 125.08\nShipping | 20 | GBP 324.48\n\nSubtotal: GBP 16,417.34\nTax: GBP 0.00\nAmount payable: GBP 16,417.34",
+  "truth": {
+   "vendor": "Bluebird Print Works Inc",
+   "date": "2023-07-01",
+   "total": 16417.34,
+   "currency": "GBP"
+  }
+ },
+ {
+  "id": 75,
+  "text": "COPPERLEAF HARDWARE PVT LTD\n922 Ring Road\n\nINVOICE #53931\nInvoice date: Jul 21 2024\nDue: 20 Aug 2024\n\nItem | Qty | Unit price\nLicense fee | 6 | €209.28\nToner | 5 | €737.99\n\nSubtotal: €4,945.63\nTax: €494.56\nTOTAL DUE: €5,440.19",
+  "truth": {
+   "vendor": "Copperleaf Hardware Pvt Ltd",
+   "date": "2024-07-21",
+   "total": 5440.19,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 76,
+  "text": "WILLOW FOODS LLC\n152 Market St\n\nINVOICE #86479\nInvoice date: 17-Dec-2023\nDue: 16 Jan 2024\n\nItem | Qty | Unit price\nToner | 10 | £214.91\nCatering | 12 | £354.29\nOffice chairs | 17 | £279.01\nCatering | 14 | £732.58\n\nSubtotal: £21,399.87\nTax: £1,069.99\nAmount payable: £22,469.86",
+  "truth": {
+   "vendor": "Willow Foods LLC",
+   "date": "2023-12-17",
+   "total": 22469.86,
+   "currency": "GBP"
+  }
+ },
+ {
+  "id": 77,
+  "text": "HARBOR ENERGY\n326 Market St\n\nINVOICE #98601\nInvoice date: 2023-07-29\nDue: 28 Aug 2023\n\nItem | Qty | Unit price\nCatering | 3 | USD 715.05\nConsulting hours | 4 | USD 803.71\n\nSubtotal: USD 5,359.99\nTax: USD 964.80\nTotal: USD 6,324.79",
+  "truth": {
+   "vendor": "Harbor Energy",
+   "date": "2023-07-29",
+   "total": 6324.79,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 78,
+  "text": "REDWOOD FREIGHT GMBH\n449 Elm Ave\n\nINVOICE #44619\nInvoice date: 23 August 2023\nDue: 22 Sep 2023\n\nItem | Qty | Unit price\nConsulting hours | 6 | €791.40\nToner | 14 | €549.39\n\nSubtotal: €12,439.86\nTax: €621.99\nAmount payable: €13,061.85",
+  "truth": {
+   "vendor": "Redwood Freight GmbH",
+   "date": "2023-08-23",
+   "total": 13061.85,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 79,
+  "text": "JUNIPER HARDWARE LLC\n41 Elm Ave\n\nINVOICE #91265\nInvoice date: 27 March 2024\nDue: 26 Apr 2024\n\nItem | Qty | Unit price\nCatering | 11 | USD 213.62\n\nSubtotal: USD 2,349.82\nTax: USD 422.97\nTotal: USD 2,772.79",
+  "truth": {
+   "vendor": "Juniper Hardware LLC",
+   "date": "2024-03-27",
+   "total": 2772.79,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 80,
+  "text": "GRANITE TEXTILES\n468 Market St\n\nINVOICE #18977\nInvoice date: 2024-02-08\nDue: 09 Mar 2024\n\nItem | Qty | Unit price\nLicense fee | 18 | INR 331.07\nRepairs | 20 | INR 749.29\n\nSubtotal: INR 20,945.06\nTax: INR 1,047.25\nTotal: INR 21,992.31",
+  "truth": {
+   "vendor": "Granite Textiles",
+   "date": "2024-02-08",
+   "total": 21992.31,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 81,
+  "text": "WILLOW TEXTILES LTD\n142 Market St\n\nINVOICE #97234\nInvoice date: September 29, 2023\nDue: 29 Oct 2023\n\nItem | Qty | Unit price\nRepairs | 5 | ₹326.72\n\nSubtotal: ₹1,633.60\nTax: ₹0.00\nAmount payable: ₹1,633.60",
+  "truth": {
+   "vendor": "Willow Textiles Ltd",
+   "date": "2023-09-29",
+   "total": 1633.6,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 82,
+  "text": "ORION SUPPLIES LTD\n894 Market St\n\nINVOICE #99881\nInvoice date: 19 February 2024\nDue: 20 Mar 2024\n\nItem | Qty | Unit price\nOffice chairs | 18 | Rs. 315.82\n\nSubtotal: Rs. 5,684.76\nTax: Rs. 568.48\nTOTAL DUE: Rs. 6,253.24",
+  "truth": {
+   "vendor": "Orion Supplies Ltd",
+   "date": "2024-02-19",
+   "total": 6253.24,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 83,
+  "text": "PINECREST LABS INC\n761 Elm Ave\n\nINVOICE #96508\nInvoice date: 09/10/2023\nDue: 08 Nov 2023\n\nItem | Qty | Unit price\nCloud storage | 17 | €834.23\nShipping | 3 | €277.77\nCatering | 8 | €666.37\nCatering | 5 | €212.31\n\nSubtotal: €21,407.73\nTax: €1,070.39\nTotal: €22,478.12",
+  "truth": {
+   "vendor": "Pinecrest Labs Inc",
+   "date": "2023-10-09",
+   "total": 22478.12,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 84,
+  "text": "VERTEX DESIGN CO LLC\n353 High Road\n\nINVOICE #34502\nInvoice date: 03/05/2023\nDue: 02 Jun 2023\n\nItem | Qty | Unit price\nLicense fee | 12 | INR 570.78\nCloud storage | 14 | INR 253.28\nCatering | 10 | INR 780.53\nOffice chairs | 10 | INR 112.96\n\nSubtotal: INR 19,330.18\nTax: INR 966.51\nTotal: INR 20,296.69",
+  "truth": {
+   "vendor": "Vertex Design Co LLC",
+   "date": "2023-05-03",
+   "total": 20296.69,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 85,
+  "text": "PINECREST LOGISTICS\n50 Market St\n\nINVOICE #63281\nInvoice date: 29 January 2024\nDue: 28 Feb 2024\n\nItem | Qty | Unit price\nLicense fee | 13 | INR 454.49\nOffice chairs | 8 | INR 286.50\nConsulting hours | 3 | INR 427.23\nCatering | 8 | INR 739.59\n\nSubtotal: INR 15,398.78\nTax: INR 2,771.78\nTotal: INR 18,170.56",
+  "truth": {
+   "vendor": "Pinecrest Logistics",
+   "date": "2024-01-29",
+   "total": 18170.56,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 86,
+  "text": "ORION ENERGY INC\n958 High Road\n\nINVOICE #20690\nInvoice date: Jul 02 2023\nDue: 01 Aug 2023\n\nItem | Qty | Unit price\nConsulting hours | 8 | $857.83\nConsulting hours | 13 | $483.45\nPaper reams | 4 | $740.25\n\nSubtotal: $16,108.49\nTax: $3,221.70\nTotal: $19,330.19",
+  "truth": {
+   "vendor": "Orion Energy Inc",
+   "date": "2023-07-02",
+   "total": 19330.19,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 87,
+  "text": "ORION SUPPLIES PVT LTD\n216 Elm Ave\n\nINVOICE #15399\nInvoice date: 28-Sep-2024\nDue: 28 Oct 2024\n\nItem | Qty | Unit price\nLicense fee | 8 | ₹835.85\nCatering | 16 | ₹727.61\n\nSubtotal: ₹18,328.56\nTax: ₹3,299.14\nTotal: ₹21,627.70",
+  "truth": {
+   "vendor": "Orion Supplies Pvt Ltd",
+   "date": "2024-09-28",
+   "total": 21627.7,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 88,
+  "text": "NORTHWIND DESIGN CO INC\n636 High Road\n\nINVOICE #59664\nInvoice date: January 12, 2024\nDue: 11 Feb 2024\n\nItem | Qty | Unit price\nToner | 3 | GBP 230.29\nShipping | 4 | GBP 249.22\n\nSubtotal: GBP 1,687.75\nTax: GBP 84.39\nAmount payable: GBP 1,772.14",
+  "truth": {
+   "vendor": "Northwind Design Co Inc",
+   "date": "2024-01-12",
+   "total": 1772.14,
+   "currency": "GBP"
+  }
+ },
+ {
+  "id": 89,
+  "text": "SUMMIT PRINT WORKS GMBH\n840 High Road\n\nINVOICE #69480\nInvoice date: June 04, 2024\nDue: 04 Jul 2024\n\nItem | Qty | Unit price\nShipping | 17 | $804.47\nOffice chairs | 6 | $412.14\nCloud storage | 5 | $377.51\nCatering | 3 | $510.66\n\nSubtotal: $19,568.36\nTax: $1,956.84\nTotal: $21,525.20",
+  "truth": {
+   "vendor": "Summit Print Works GmbH",
+   "date": "2024-06-04",
+   "total": 21525.2,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 90,
+  "text": "GRANITE HARDWARE LTD\n993 Market St\n\nINVOICE #34589\nInvoice date: 02/04/2024\nDue: 02 May 2024\n\nItem | Qty | Unit price\nLicense fee | 14 | USD 220.75\nOffice chairs | 16 | USD 131.19\nOffice chairs | 10 | USD 327.18\nOffice chairs | 20 | USD 839.02\n\nSubtotal: USD 25,241.74\nTax: USD 1,262.09\nAmount payable: USD 26,503.83",
+  "truth": {
+   "vendor": "Granite Hardware Ltd",
+   "date": "2024-04-02",
+   "total": 26503.83,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 91,
+  "text": "HARBOR SUPPLIES LLC\n49 Ring Road\n\nINVOICE #99402\nInvoice date: 18-Dec-2023\nDue: 17 Jan 2024\n\nItem | Qty | Unit price\nOffice chairs | 13 | USD 611.61\nCatering | 16 | USD 176.89\n\nSubtotal: USD 10,781.17\nTax: USD 1,940.61\nTOTAL DUE: USD 12,721.78",
+  "truth": {
+   "vendor": "Harbor Supplies LLC",
+   "date": "2023-12-18",
+   "total": 12721.78,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 92,
+  "text": "SUMMIT ANALYTICS PVT LTD\n454 High Road\n\nINVOICE #96616\nInvoice date: Jul 09 2024\nDue: 08 Aug 2024\n\nItem | Qty | Unit price\nLicense fee | 20 | ₹400.03\nLicense fee | 16 | ₹814.93\nCloud storage | 18 | ₹659.33\nConsulting hours | 2 | ₹60.73\n\nSubtotal: ₹33,028.88\nTax: ₹1,651.44\nTOTAL DUE: ₹34,680.32",
+  "truth": {
+   "vendor": "Summit Analytics Pvt Ltd",
+   "date": "2024-07-09",
+   "total": 34680.32,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 93,
+  "text": "WILLOW FREIGHT\n867 Elm Ave\n\nINVOICE #18824\nInvoice date: October 21, 2023\nDue: 20 Nov 2023\n\nItem | Qty | Unit price\nPaper reams | 12 | GBP 503.84\nCloud storage | 15 | GBP 354.78\n\nSubtotal: GBP 11,367.78\nTax: GBP 1,136.78\nTOTAL DUE: GBP 12,504.56",
+  "truth": {
+   "vendor": "Willow Freight",
+   "date": "2023-10-21",
+   "total": 12504.56,
+   "currency": "GBP"
+  }
+ },
+ {
+  "id": 94,
+  "text": "HARBOR ANALYTICS GMBH\n600 Elm Ave\n\nINVOICE #80889\nInvoice date: April 20, 2024\nDue: 20 May 2024\n\nItem | Qty | Unit price\nConsulting hours | 13 | EUR 190.55\n\nSubtotal: EUR 2,477.15\nTax: EUR 445.89\nAmount payable: EUR 2,923.04",
+  "truth": {
+   "vendor": "Harbor Analytics GmbH",
+   "date": "2024-04-20",
+   "total": 2923.04,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 95,
+  "text": "NORTHWIND FREIGHT LLC\n603 Ring Road\n\nINVOICE #30103\nInvoice date: 2024-06-27\nDue: 27 Jul 2024\n\nItem | Qty | Unit price\nToner | 18 | INR 64.11\nOffice chairs | 1 | INR 187.54\nCloud storage | 10 | INR 79.92\nConsulting hours | 8 | INR 554.41\n\nSubtotal: INR 6,576.00\nTax: INR 0.00\nTotal: INR 6,576.00",
+  "truth": {
+   "vendor": "Northwind Freight LLC",
+   "date": "2024-06-27",
+   "total": 6576.0,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 96,
+  "text": "HARBOR DESIGN CO GMBH\n395 Market St\n\nINVOICE #25282\nInvoice date: 2023-10-13\nDue: 12 Nov 2023\n\nItem | Qty | Unit price\nToner | 11 | EUR 209.33\nRepairs | 3 | EUR 44.39\nCloud storage | 19 | EUR 509.39\nShipping | 17 | EUR 434.10\n\nSubtotal: EUR 19,493.91\nTax: EUR 1,949.39\nAmount payable: EUR 21,443.30",
+  "truth": {
+   "vendor": "Harbor Design Co GmbH",
+   "date": "2023-10-13",
+   "total": 21443.3,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": 97,
+  "text": "JUNIPER ANALYTICS LTD\n299 Ring Road\n\nINVOICE #90763\nInvoice date: May 02 2023\nDue: 01 Jun 2023\n\nItem | Qty | Unit price\nRepairs | 9 | ₹348.95\n\nSubtotal: ₹3,140.55\nTax: ₹314.06\nTOTAL DUE: ₹3,454.61",
+  "truth": {
+   "vendor": "Juniper Analytics Ltd",
+   "date": "2023-05-02",
+   "total": 3454.61,
+   "currency": "INR"
+  }
+ },
+ {
+  "id": 98,
+  "text": "BLUEBIRD CONSULTING PVT LTD\n132 Elm Ave\n\nINVOICE #14542\nInvoice date: 19-Jul-2024\nDue: 18 Aug 2024\n\nItem | Qty | Unit price\nConsulting hours | 9 | $301.77\nCloud storage | 4 | $554.04\nCatering | 3 | $230.11\nShipping | 17 | $72.20\n\nSubtotal: $6,849.82\nTax: $1,369.96\nTOTAL DUE: $8,219.78",
+  "truth": {
+   "vendor": "Bluebird Consulting Pvt Ltd",
+   "date": "2024-07-19",
+   "total": 8219.78,
+   "currency": "USD"
+  }
+ },
+ {
+  "id": 99,
+  "text": "TIDEWATER LOGISTICS PVT LTD\n284 Market St\n\nINVOICE #20915\nInvoice date: Aug 11 2023\nDue: 10 Sep 2023\n\nItem | Qty | Unit price\nLicense fee | 20 | €630.05\nOffice chairs | 12 | €146.38\nCloud storage | 18 | €767.78\nLicense fee | 15 | €746.26\n\nSubtotal: €39,371.50\nTax: €1,968.58\nTotal: €41,340.08",
+  "truth": {
+   "vendor": "Tidewater Logistics Pvt Ltd",
+   "date": "2023-08-11",
+   "total": 41340.08,
+   "currency": "EUR"
+  }
+ }
+]
