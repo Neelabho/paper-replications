@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper replications</title>
+<meta name="description" content="Five ML papers replicated from scratch on one laptop, with every number next to the published one.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F5F1}
+a{color:#1F4FD1}a:hover{color:#163A9C}
+.t{border-collapse:separate;border-spacing:0;overflow:clip;border:1px solid #DEDCD4;border-radius:12px;background:#FFFFFF}
+.t th,.t td{border-bottom:1px solid #E8E6DF;padding:14px 16px;text-align:left;vertical-align:top}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #16181D; background: #F6F5F1; min-height: 100vh">
+
+<header style="border-bottom: 1px solid #E2E0D8; background: #F6F5F1">
+<nav style="max-width: 1120px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #16181D; text-decoration: none">[YOUR NAME]</a>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; font-size: 15px">
+<a href="#work" style="color: #4A4F5A; text-decoration: none">Work</a>
+<a href="#research" style="color: #16181D; text-decoration: none; font-weight: 600">Research</a>
+<a href="#writing" style="color: #4A4F5A; text-decoration: none">Writing</a>
+<a href="#about" style="color: #4A4F5A; text-decoration: none">About</a>
+<a href="https://github.com/Neelabho/paper-replications" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #16181D; color: #FFFFFF; text-decoration: none; font-weight: 500">View on GitHub</a>
+</div>
+</nav>
+</header>
+
+<main id="research" style="max-width: 1120px; margin: 0 auto; padding: 72px 32px 96px; display: flex; flex-direction: column; gap: 88px">
+
+<section style="display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #1F4FD1">Research · Replications · December 2026</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(38px, 6vw, 60px); line-height: 1.04; letter-spacing: -0.02em; max-width: 880px">Five ML papers, rebuilt from scratch on one laptop</h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.55; color: #3F4450; max-width: 760px">I re-implemented the core of each paper myself (decoding loops, eval statistics, late-interaction retrieval, constrained generation), ran it on an Apple M5 Pro, and put every number next to the published one. Where my result differs, I say by how much and why.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 8px">
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 12px; padding: 20px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700">5</div>
+<div style="font-size: 14px; color: #4A4F5A">papers, from decoding to retrieval</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 12px; padding: 20px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #1C7C54">4 + 1</div>
+<div style="font-size: 14px; color: #4A4F5A">headline reproduced, plus one in part</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 12px; padding: 20px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700">95%</div>
+<div style="font-size: 14px; color: #4A4F5A">confidence interval on every eval number</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 12px; padding: 20px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700">24 GB</div>
+<div style="font-size: 14px; color: #4A4F5A">one laptop, no cloud GPUs</div>
+</div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 34px; letter-spacing: -0.01em">My findings vs the published papers</h2>
+<p style="margin: 0; font-size: 16px; color: #4A4F5A; max-width: 760px">Brackets are 95% confidence intervals. Smaller models and samples than the papers', so exact matches are not expected; the direction and size of each effect are what I test.</p>
+<div style="overflow-x: auto">
+<table class="t" style="width: 100%; min-width: 860px; font-size: 15px; line-height: 1.45">
+<thead>
+<tr>
+<th scope="col" style="width: 22%; background: #16181D; color: #FFFFFF; font-weight: 600">Paper</th>
+<th scope="col" style="width: 26%; background: #16181D; color: #FFFFFF; font-weight: 600">Published result</th>
+<th scope="col" style="width: 34%; background: #16181D; color: #FFFFFF; font-weight: 600">My result</th>
+<th scope="col" style="width: 18%; background: #16181D; color: #FFFFFF; font-weight: 600">Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" style="font-weight: 600">Nucleus sampling<div style="font-weight: 400; font-size: 13px; color: #5A5F6B">Holtzman et al., ICLR 2020</div></th>
+<td>Greedy ends in a repetition loop <b>73.7%</b>; nucleus 0.4%</td>
+<td>Greedy <b>68%</b>, nucleus 0%; nucleus perplexity closest to human (18.0 vs 19.9). GPT-2 Large, 100 prompts</td>
+<td><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; background: #DDF2E7; color: #135A3C; font-weight: 600; font-size: 13px">Reproduced</span></td>
+</tr>
+<tr>
+<th scope="row" style="font-weight: 600">Prompt-format sensitivity<div style="font-weight: 400; font-size: 13px; color: #5A5F6B">Sclar et al., ICLR 2024</div></th>
+<td>Formatting alone moves accuracy up to <b>76 pts</b>; formats don't transfer across models</td>
+<td>Up to <b>53 pts</b> on Qwen3-0.6B; Qwen3-1.7B within noise; format rank correlation −0.42 to +0.23</td>
+<td><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; background: #FCEBD9; color: #8A3D0B; font-weight: 600; font-size: 13px">Partly reproduced</span></td>
+</tr>
+<tr>
+<th scope="row" style="font-weight: 600">LLM-as-a-Judge + error bars<div style="font-weight: 400; font-size: 13px; color: #5A5F6B">Zheng et al. 2023; Miller 2024</div></th>
+<td>GPT-4 agrees with experts <b>85%</b> (experts with each other 81%)</td>
+<td>Local Qwen3-8B <b>81.0% [74.5, 87.6]</b>, same as GPT-4 on the same 300 votes (81.1%). Verbosity bias not reproduced</td>
+<td><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; background: #DDF2E7; color: #135A3C; font-weight: 600; font-size: 13px">Reproduced</span><div style="font-size: 13px; color: #5A5F6B; margin-top: 6px">bias claim in part</div></td>
+</tr>
+<tr>
+<th scope="row" style="font-weight: 600">ColPali retrieval<div style="font-weight: 400; font-size: 13px; color: #5A5F6B">Faysse et al. 2024</div></th>
+<td>DocVQA nDCG@5 <b>54.4</b>; BM25 on OCR 36.8</td>
+<td>ColPali <b>52.6 [48.6, 56.6]</b>; BM25 on OCR 29.9; my MaxSim matches the library exactly</td>
+<td><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; background: #DDF2E7; color: #135A3C; font-weight: 600; font-size: 13px">Reproduced</span></td>
+</tr>
+<tr>
+<th scope="row" style="font-weight: 600">Guided generation<div style="font-weight: 400; font-size: 13px; color: #5A5F6B">Willard &amp; Louf 2023</div></th>
+<td>Indexed masking costs <b>O(1)</b> per token instead of an O(N) vocabulary scan</td>
+<td><b>0.06 ms vs 77 ms</b> per token (1,287×); 100% valid JSON vs 92%, field accuracy unchanged</td>
+<td><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; background: #DDF2E7; color: #135A3C; font-weight: 600; font-size: 13px">Reproduced</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 34px; letter-spacing: -0.01em">Headline numbers, side by side</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; font-size: 14px; color: #3F4450">
+<div style="display: flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 14px; height: 14px; border-radius: 3px; background: #9EA3AD"></span>Published</div>
+<div style="display: flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 14px; height: 14px; border-radius: 3px; background: #1F4FD1"></span>Mine</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 20px">
+
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="font-weight: 600">Greedy generations stuck in a loop (%)</div>
+<div style="display: flex; flex-direction: column; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 13px">
+<div style="display: flex; align-items: center; gap: 10px"><div style="flex: 1; background: #EFEEE9; border-radius: 4px; height: 22px"><div style="width: 73.7%; height: 22px; background: #9EA3AD; border-radius: 4px"></div></div><span style="width: 44px">73.7</span></div>
+<div style="display: flex; align-items: center; gap: 10px"><div style="flex: 1; background: #EFEEE9; border-radius: 4px; height: 22px"><div style="width: 68%; height: 22px; background: #1F4FD1; border-radius: 4px"></div></div><span style="width: 44px">68.0</span></div>
+</div>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="font-weight: 600">Largest accuracy spread from formatting (pts)</div>
+<div style="display: flex; flex-direction: column; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 13px">
+<div style="display: flex; align-items: center; gap: 10px"><div style="flex: 1; background: #EFEEE9; border-radius: 4px; height: 22px"><div style="width: 76%; height: 22px; background: #9EA3AD; border-radius: 4px"></div></div><span style="width: 44px">76</span></div>
+<div style="display: flex; align-items: center; gap: 10px"><div style="flex: 1; background: #EFEEE9; border-radius: 4px; height: 22px"><div style="width: 53%; height: 22px; background: #1F4FD1; border-radius: 4px"></div></div><span style="width: 44px">53</span></div>
+</div>
+<div style="font-size: 13px; color: #5A5F6B">LLaMA-2-13B vs Qwen3-0.6B</div>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="font-weight: 600">Judge agrees with experts, non-tie votes (%)</div>
+<div style="display: flex; flex-direction: column; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 13px">
+<div style="display: flex; align-items: center; gap: 10px"><div style="flex: 1; background: #EFEEE9; border-radius: 4px; height: 22px"><div style="width: 85%; height: 22px; background: #9EA3AD; border-radius: 4px"></div></div><span style="width: 44px">85.0</span></div>
+<div style="display: flex; align-items: center; gap: 10px"><div style="flex: 1; background: #EFEEE9; border-radius: 4px; height: 22px"><div style="width: 81%; height: 22px; background: #1F4FD1; border-radius: 4px"></div></div><span style="width: 44px">81.0</span></div>
+</div>
+<div style="font-size: 13px; color: #5A5F6B">GPT-4 vs local Qwen3-8B</div>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="font-weight: 600">ColPali on DocVQA, nDCG@5</div>
+<div style="display: flex; flex-direction: column; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 13px">
+<div style="display: flex; align-items: center; gap: 10px"><div style="flex: 1; background: #EFEEE9; border-radius: 4px; height: 22px"><div style="width: 54.4%; height: 22px; background: #9EA3AD; border-radius: 4px"></div></div><span style="width: 44px">54.4</span></div>
+<div style="display: flex; align-items: center; gap: 10px"><div style="flex: 1; background: #EFEEE9; border-radius: 4px; height: 22px"><div style="width: 52.6%; height: 22px; background: #1F4FD1; border-radius: 4px"></div></div><span style="width: 44px">52.6</span></div>
+</div>
+<div style="font-size: 13px; color: #5A5F6B">Scale 0 to 100</div>
+</div>
+
+</div>
+</section>
+
+<section id="work" style="display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 34px; letter-spacing: -0.01em">The five replications</h2>
+
+<article style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 16px; padding: 32px; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #1F4FD1">01 · Decoding</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px">Why greedy decoding repeats itself</h3>
+<p style="margin: 0; line-height: 1.6; color: #3F4450">A hand-written generation loop for GPT-2 Large with greedy, beam, temperature, top-k and top-p. Greedy and beam fall into loops; nucleus sampling lands closest to human text. My top-p matches the library token for token on 4 of 5 prompts, and my beam search matches exactly.</p>
+<p style="margin: 0; line-height: 1.6; color: #3F4450"><b>Didn't match:</b> beam loops more (43% vs 29%), and perplexities run higher, because Wikipedia prompts are out of domain for GPT-2.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; font-weight: 500"><a href="https://github.com/Neelabho/paper-replications/tree/main/01-nucleus-sampling">Code</a><a href="https://github.com/Neelabho/paper-replications/blob/main/01-nucleus-sampling/writeups/01%20Replication%20Report.pdf">Report</a><a href="https://github.com/Neelabho/paper-replications/blob/main/01-nucleus-sampling/writeups/01%20Replication%20Playbook.pdf">Playbook</a></div>
+</div>
+<img src="img/p1-repetition.png" alt="Bar charts: share of generations ending in a loop, and distinct-2, for each decoding method" style="flex: 1 1 440px; min-width: 0; width: 100%; height: auto; border-radius: 8px; border: 1px solid #EFEEE9">
+</article>
+
+<article style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 16px; padding: 32px; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #1F4FD1">02 · Evaluation</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px">A colon vs a newline: 53 points of accuracy</h3>
+<p style="margin: 0; line-height: 1.6; color: #3F4450">24 equivalent prompt formats × 3 tasks × 2 models, scored by label log-probability. On AG News, Qwen3-0.6B ranges from 23.5% to 76.5% depending only on casing and separators. The best format for one model is never the best for the other.</p>
+<p style="margin: 0; line-height: 1.6; color: #3F4450"><b>Didn't match:</b> Qwen3-1.7B's spread is no larger than sampling noise; I compared every spread against a simulated noise baseline.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; font-weight: 500"><a href="https://github.com/Neelabho/paper-replications/tree/main/02-prompt-format">Code</a><a href="https://github.com/Neelabho/paper-replications/blob/main/02-prompt-format/writeups/02%20Replication%20Report.pdf">Report</a><a href="https://github.com/Neelabho/paper-replications/blob/main/02-prompt-format/writeups/02%20Replication%20Playbook.pdf">Playbook</a></div>
+</div>
+<img src="img/p2-formats.png" alt="Dot plots of accuracy for 24 prompt formats on three tasks for two models" style="flex: 1 1 440px; min-width: 0; width: 100%; height: auto; border-radius: 8px; border: 1px solid #EFEEE9">
+</article>
+
+<article style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 16px; padding: 32px; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #1F4FD1">03 · Evaluation</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px">A laptop judge that agrees with experts as often as GPT-4</h3>
+<p style="margin: 0; line-height: 1.6; color: #3F4450">The paper's own judge prompt, run locally on 300 expert votes from MT-Bench, each pair judged in both orders. Every number has a 95% interval clustered by question, from a small statistics module I wrote following Miller (2024).</p>
+<p style="margin: 0; line-height: 1.6; color: #3F4450"><b>Didn't match:</b> padding an answer made both judges like it less, not more. My attacks were cruder than the paper's.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; font-weight: 500"><a href="https://github.com/Neelabho/paper-replications/tree/main/03-llm-judge">Code</a><a href="https://github.com/Neelabho/paper-replications/blob/main/03-llm-judge/writeups/03%20Replication%20Report.pdf">Report</a><a href="https://github.com/Neelabho/paper-replications/blob/main/03-llm-judge/writeups/03%20Replication%20Playbook.pdf">Playbook</a></div>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div style="background: #F6F5F1; border-radius: 10px; padding: 18px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700">81.0%</div><div style="font-size: 14px; color: #4A4F5A">Qwen3-8B vs experts</div></div>
+<div style="background: #F6F5F1; border-radius: 10px; padding: 18px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700">81.1%</div><div style="font-size: 14px; color: #4A4F5A">GPT-4, same votes</div></div>
+<div style="background: #F6F5F1; border-radius: 10px; padding: 18px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700">82.0%</div><div style="font-size: 14px; color: #4A4F5A">experts vs each other</div></div>
+<div style="background: #F6F5F1; border-radius: 10px; padding: 18px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700">1 in 5</div><div style="font-size: 14px; color: #4A4F5A">pairs flip when A and B swap</div></div>
+</div>
+</article>
+
+<article style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 16px; padding: 32px; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #1F4FD1">04 · Retrieval</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px">Searching page images beats searching OCR text</h3>
+<p style="margin: 0; line-height: 1.6; color: #3F4450">ColPali embeds each page as ~1,000 patch vectors; I wrote the MaxSim scorer and nDCG@5 myself. It wins by 22.7 points over BM25 on OCR. On 78 queries it ranks the right page first while BM25 misses the top 5: handwriting, faded scans, tables and photos.</p>
+<p style="margin: 0; line-height: 1.6; color: #3F4450"><b>The cost:</b> 258 KB per page in the index, about 1,000× a single vector.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; font-weight: 500"><a href="https://github.com/Neelabho/paper-replications/tree/main/04-colpali">Code</a><a href="https://github.com/Neelabho/paper-replications/blob/main/04-colpali/writeups/04%20Replication%20Report.pdf">Report</a><a href="https://github.com/Neelabho/paper-replications/blob/main/04-colpali/writeups/04%20Replication%20Playbook.pdf">Playbook</a></div>
+</div>
+<img src="img/p4-colpali-errors.png" alt="Ten document pages where ColPali ranked the right page first and BM25 on OCR missed the top five" style="flex: 1 1 440px; min-width: 0; width: 100%; height: auto; border-radius: 8px; border: 1px solid #EFEEE9">
+</article>
+
+<article style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 16px; padding: 32px; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #1F4FD1">05 · Constrained generation</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px">Always-valid JSON at no extra cost per token</h3>
+<p style="margin: 0; line-height: 1.6; color: #3F4450">A regex becomes a state machine; for each state I precompute which of 151,669 tokens are allowed, so each step is a lookup. Checked against the Outlines library: mine never allows a token it rejects.</p>
+<p style="margin: 0; line-height: 1.6; color: #3F4450"><b>The catch:</b> forcing the format can hide an error. A model that started a date as “03-” was forced into “0362-03-20”: valid, and wrong.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; font-weight: 500"><a href="https://github.com/Neelabho/paper-replications/tree/main/05-guided-generation">Code</a><a href="https://github.com/Neelabho/paper-replications/blob/main/05-guided-generation/writeups/05%20Replication%20Report.pdf">Report</a><a href="https://github.com/Neelabho/paper-replications/blob/main/05-guided-generation/writeups/05%20Replication%20Playbook.pdf">Playbook</a></div>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div style="background: #F6F5F1; border-radius: 10px; padding: 18px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700">77 ms</div><div style="font-size: 14px; color: #4A4F5A">mask per token, scanning</div></div>
+<div style="background: #F6F5F1; border-radius: 10px; padding: 18px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700">0.06 ms</div><div style="font-size: 14px; color: #4A4F5A">mask per token, indexed</div></div>
+<div style="background: #F6F5F1; border-radius: 10px; padding: 18px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700">100%</div><div style="font-size: 14px; color: #4A4F5A">valid JSON (92% without)</div></div>
+<div style="background: #F6F5F1; border-radius: 10px; padding: 18px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700">7.1 s</div><div style="font-size: 14px; color: #4A4F5A">one-time index build</div></div>
+</div>
+</article>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 34px; letter-spacing: -0.01em">How I replicate a paper</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px">
+<div style="border-top: 3px solid #1F4FD1; padding-top: 16px; display: flex; flex-direction: column; gap: 8px"><div style="font-weight: 600; font-size: 17px">Read in three passes</div><div style="color: #4A4F5A; line-height: 1.55; font-size: 15px">Claim in one sentence, the one number to reproduce, then the exact algorithm while coding.</div></div>
+<div style="border-top: 3px solid #1F4FD1; padding-top: 16px; display: flex; flex-direction: column; gap: 8px"><div style="font-weight: 600; font-size: 17px">Write the core myself</div><div style="color: #4A4F5A; line-height: 1.55; font-size: 15px">The mechanism comes from the equations; libraries only load data and models.</div></div>
+<div style="border-top: 3px solid #1F4FD1; padding-top: 16px; display: flex; flex-direction: column; gap: 8px"><div style="font-weight: 600; font-size: 17px">Check against a reference</div><div style="color: #4A4F5A; line-height: 1.55; font-size: 15px">Same seed, same inputs, compared with the library before any number is trusted.</div></div>
+<div style="border-top: 3px solid #1F4FD1; padding-top: 16px; display: flex; flex-direction: column; gap: 8px"><div style="font-weight: 600; font-size: 17px">Report the gap honestly</div><div style="color: #4A4F5A; line-height: 1.55; font-size: 15px">Every number beside the paper's, with error bars and a reason for each difference.</div></div>
+</div>
+</section>
+
+</main>
+
+<footer id="about" style="border-top: 1px solid #E2E0D8">
+<div style="max-width: 1120px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; color: #4A4F5A">
+<span>© 2026 [YOUR NAME]</span>
+<a href="https://github.com/Neelabho/paper-replications">github.com/Neelabho/paper-replications</a>
+</div>
+</footer>
+
+</div>
+</body>
+</html>

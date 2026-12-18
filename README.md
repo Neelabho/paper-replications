@@ -15,6 +15,10 @@ Each folder has `README.md` (results first), `notes.md` (three-pass reading note
 - **NN Replication Report** in the ML Reproducibility Challenge format: reproducibility summary, claims tested, methodology, results next to the paper's, what did and did not reproduce.
 - **NN Replication Playbook**: how replicators work in general, then this replication step by step with the decisions, checks and fixes.
 
+## Website page
+
+`website/replications.html` is a self-contained research page (findings vs the published papers, one card per paper, figures in `website/img/`) ready to drop into a personal site. Replace `[YOUR NAME]` in the header and footer.
+
 ## Environments (one per conflicting dependency set)
 
 | Environment | Used for | Location |
